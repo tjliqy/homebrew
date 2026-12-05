@@ -1,0 +1,7636 @@
+{
+	"_meta": {
+		"sources": [
+			{
+				"json": "DnDBeyondDrops",
+				"abbreviation": "BndD",
+				"full": "空际远坠",
+				"url": "https://www.dndbeyond.com/en/drops",
+				"version": "2026-09-03",
+				"authors": [
+					"D&D Beyond"
+				],
+				"convertedBy": [
+					"Giddy"
+				],
+				"partnered": true,
+				"color": "ac6b19",
+				"colorNight": "ffeea4"
+			}
+		],
+		"featCategories": {
+			"PPact": "位面契约"
+		},
+		"edition": "one",
+		"dateAdded": 1778257975,
+		"dateLastModified": 1788616877,
+		"_dateLastModifiedHash": "64d40e6ae0"
+	},
+	"background": [
+		{
+			"ENG_name": "Pact Seeker",
+			"name": "契约追寻者",
+			"source": "DnDBeyondDrops",
+			"page": "2026-05-07",
+			"edition": "one",
+			"ability": [
+				{
+					"choose": {
+						"weighted": {
+							"from": [
+								"con",
+								"int",
+								"cha"
+							],
+							"weights": [
+								2,
+								1
+							]
+						}
+					}
+				},
+				{
+					"choose": {
+						"weighted": {
+							"from": [
+								"con",
+								"int",
+								"cha"
+							],
+							"weights": [
+								1,
+								1,
+								1
+							]
+						}
+					}
+				}
+			],
+			"feats": [
+				{
+					"anyFromCategory": {
+						"category": [
+							"PPact"
+						]
+					}
+				}
+			],
+			"skillProficiencies": [
+				{
+					"arcana": true,
+					"persuasion": true
+				}
+			],
+			"toolProficiencies": [
+				{
+					"calligrapher's supplies": true
+				}
+			],
+			"startingEquipment": [
+				{
+					"a": [
+						"书籍|XPHB",
+						"书法工具|XPHB",
+						"墨水|XPHB",
+						{
+							"item": "墨水|XPHB",
+							"displayName": "墨水笔"
+						},
+						{
+							"item": "羊皮纸|XPHB",
+							"displayName": "羊皮纸（10 张）"
+						},
+						"旅行服装|XPHB",
+						{
+							"value": 200
+						}
+					],
+					"b": [
+						{
+							"value": 5000
+						}
+					]
+				}
+			],
+			"entries": [
+				{
+					"type": "list",
+					"style": "list-hang-notitle",
+					"items": [
+						{
+							"ENG_name": "Ability Scores:",
+							"type": "item",
+							"name": "属性值：",
+							"entry": "体质，智力，魅力"
+						},
+						{
+							"ENG_name": "Feat:",
+							"type": "item",
+							"name": "专长：",
+							"entry": "{@filter 选择一项位面契约专长|feats|category=ppact}"
+						},
+						{
+							"ENG_name": "Skill Proficiencies:",
+							"type": "item",
+							"name": "技能熟练项：",
+							"entry": "{@skill 奥秘|XPHB}和{@skill 游说|XPHB}"
+						},
+						{
+							"ENG_name": "Tool Proficiencies:",
+							"type": "item",
+							"name": "工具熟练项：",
+							"entry": "{@item 书法工具|XPHB}"
+						},
+						{
+							"ENG_name": "Equipment:",
+							"type": "item",
+							"name": "装备：",
+							"entry": "选择 A 或 B：(A) {@item 书籍|XPHB}、{@item 书法工具|XPHB}、{@item 墨水|XPHB}、{@item 墨水|XPHB}笔、{@item 羊皮纸|XPHB} (10 张)、{@item 旅行服装|XPHB}、2 GP；或 (B) 50 GP"
+						}
+					]
+				}
+			],
+			"hasFluff": true
+		}
+	],
+	"backgroundFluff": [
+		{
+			"ENG_name": "Pact Seeker",
+			"name": "契约追寻者",
+			"source": "DnDBeyondDrops",
+			"entries": [
+				"你心中早有一个目标。也许你在寻求知识或力量，也许你在探寻隐藏的秘密。总之，你的旅程引领你去寻找一位来自异位面的存在。一旦你与其建立联系，一桩交易就此缔结，你的人生也随之改变。"
+			]
+		}
+	],
+	"race": [
+		{
+			"ENG_name": "Duskling",
+			"name": "薄暮之子",
+			"source": "DnDBeyondDrops",
+			"page": "2026-09-03",
+			"edition": "one",
+			"creatureTypes": [
+				"fey"
+			],
+			"size": [
+				"M"
+			],
+			"speed": 30,
+			"darkvision": 60,
+			"sizeEntry": {
+				"ENG_name": "Size:",
+				"type": "item",
+				"name": "体型：",
+				"entries": [
+					"中型（约 4-7 尺高）"
+				]
+			},
+			"entries": [
+				{
+					"ENG_name": "Darkvision",
+					"type": "entries",
+					"name": "黑暗视觉",
+					"entries": [
+						"你拥有 60 尺{@sense 黑暗视觉|XPHB}。"
+					]
+				},
+				{
+					"ENG_name": "Enhanced Jump",
+					"type": "entries",
+					"name": "强化跳跃",
+					"entries": [
+						"你以助跑进行{@variantrule 跳高|XPHB}时，跳跃距离增加 2 尺；以助跑进行{@variantrule 跳远|XPHB}时，跳跃距离增加 10 尺。"
+					]
+				},
+				{
+					"ENG_name": "Inner Magic",
+					"type": "entries",
+					"name": "内在魔法",
+					"entries": [
+						"你的体内蕴含着魔法，可以加以操使来强化自己的身体或精神属性。当你完成一次{@variantrule 长休|XPHB}时，选择下列增益之一，其持续至你选择另一种能力为止。",
+						"你可以使用{@variantrule 附赠动作|XPHB}切换到另一种增益。你可以切换增益的次数等于你的{@variantrule 熟练|XPHB|熟练加值}，并在完成一次{@variantrule 长休|XPHB}后恢复所有已耗用的次数。",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"ENG_name": "Ardor",
+									"type": "item",
+									"name": "热忱",
+									"entries": [
+										"你的魅力属性检定，以及为避免或结束{@condition 恐慌|XPHB}状态而进行的豁免检定，具有{@variantrule 优势|XPHB}。"
+									]
+								},
+								{
+									"ENG_name": "Mobility",
+									"type": "item",
+									"name": "灵动",
+									"entries": [
+										"你的{@variantrule 速度|XPHB}增加 10 尺，且攀爬和游泳不会消耗你额外的移动距离。"
+									]
+								},
+								{
+									"ENG_name": "Vigor",
+									"type": "item",
+									"name": "活力",
+									"entries": [
+										"你获得数量等于你{@variantrule 熟练|XPHB|熟练加值}的{@variantrule 临时生命值|XPHB}，且你的力量（{@skill 运动|XPHB}）和敏捷（{@skill 特技|XPHB}）检定具有{@variantrule 优势|XPHB}。"
+									]
+								}
+							]
+						}
+					]
+				}
+			],
+			"hasFluff": true,
+			"hasFluffImages": true
+		}
+	],
+	"raceFluff": [
+		{
+			"ENG_name": "Duskling",
+			"name": "薄暮之子",
+			"source": "DnDBeyondDrops",
+			"entries": [
+				"薄暮之子是一个离开妖精荒野、迁居到外层位面与物质位面林地中的民族。妖精荒野的固有魔法仍在他们的血脉中流淌，使薄暮之子能够将魔法效应灌注于自身。",
+				"游历诸位面的薄暮之子往往生活在迁徙的社群中，追随他们放牧的牲畜群。一处资源耗尽后，他们便迁往他处。年幼的薄暮之子会玩一些大胆的游戏，以鼓励自己驾驭和运用内在的力量。"
+			],
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "external",
+						"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/races/Duskling.webp"
+					},
+					"credit": "Alejandro Pacheco"
+				}
+			]
+		}
+	],
+	"feat": [
+		{
+			"ENG_name": "Fey Pact",
+			"name": "精类契约",
+			"source": "DnDBeyondDrops",
+			"page": "2026-05-07",
+			"category": "PPact",
+			"prerequisite": [
+				{
+					"exclusiveFeatCategory": [
+						"PPact"
+					]
+				}
+			],
+			"languageProficiencies": [
+				{
+					"sylvan": true
+				},
+				{
+					"any": 1
+				}
+			],
+			"additionalSpells": [
+				{
+					"ability": {
+						"choose": [
+							"int",
+							"wis",
+							"cha"
+						]
+					},
+					"known": {
+						"_": [
+							"德鲁伊伎俩|xphb#c",
+							{
+								"choose": "level=0|school=D;E"
+							}
+						]
+					}
+				}
+			],
+			"entries": [
+				"你获得以下增益。",
+				{
+					"ENG_name": "Fey Bond",
+					"type": "entries",
+					"name": "精类羁绊",
+					"entries": [
+						"你会说木族语。若你在选择此专长时已会说木族语，则改为从《玩家手册》的语言表中学习一门由你选择的语言。你还获得{@skill 自然|XPHB}技能的{@variantrule 熟练|XPHB}。"
+					]
+				},
+				{
+					"ENG_name": "Fey Cantrips",
+					"type": "entries",
+					"name": "精类戏法",
+					"entries": [
+						"你掌握{@spell 德鲁伊伎俩|XPHB}戏法，并从预言系或惑控系魔法中另学一个由你选择的戏法。智力、感知或魅力是这些法术的施法属性（在选择此专长时决定）。"
+					]
+				},
+				{
+					"ENG_name": "Honeyed Words",
+					"type": "entries",
+					"name": "甜言蜜语",
+					"entries": [
+						"当你的一次魅力（{@skill 欺瞒|XPHB}或{@skill 游说|XPHB}）检定失败时，你可以重骰该检定，且必须使用新的结果。一旦此增益将一次失败转为成功，你在完成一次{@variantrule 长休|XPHB}前无法再次使用它。"
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Fey Sentinel",
+			"name": "精类哨卫",
+			"source": "DnDBeyondDrops",
+			"page": "2026-05-07",
+			"category": "G",
+			"prerequisite": [
+				{
+					"level": 4,
+					"feat": [
+						"精类契约|dndbeyonddrops"
+					]
+				}
+			],
+			"ability": [
+				{
+					"choose": {
+						"from": [
+							"int",
+							"wis",
+							"cha"
+						]
+					}
+				}
+			],
+			"additionalSpells": [
+				{
+					"ability": "inherit",
+					"prepared": {
+						"5": {
+							"daily": {
+								"1": [
+									"植物滋长|xphb"
+								]
+							}
+						},
+						"_": {
+							"daily": {
+								"1": [
+									"纠缠术|xphb"
+								]
+							}
+						}
+					}
+				}
+			],
+			"entries": [
+				"你获得以下增益。",
+				{
+					"ENG_name": "Fading Target",
+					"type": "entries",
+					"name": "淡化目标",
+					"entries": [
+						"当一名敌人的攻击检定未能命中你时，你可以采取{@variantrule 反应|XPHB}来获得{@condition 隐形|XPHB}状态，持续至你的下个回合开始，或直至你进行攻击检定、造成伤害或施放法术之后立即结束。一旦使用了此增益，你在完成一次{@variantrule 长休|XPHB}前无法再次使用。"
+					]
+				},
+				{
+					"ENG_name": "Fey Shift",
+					"type": "entries",
+					"name": "精类移形",
+					"entries": [
+						"当你采取{@action 疾走|XPHB}动作时，你可以放弃额外移动距离，改为传送到你可见的、距离不超过你{@variantrule 速度|XPHB}一半的未被占据空间。"
+					]
+				},
+				{
+					"ENG_name": "Nature's Roots",
+					"type": "entries",
+					"name": "自然之根",
+					"entries": [
+						"你始终保有{@spell 纠缠术|XPHB}法术。你可以不消耗法术位施放它一次，并在完成一次{@variantrule 长休|XPHB}后恢复以该方式施放它的能力。你也可以使用你拥有的任意法术位来施放它。该法术的施法属性即此专长所提升的属性。",
+						"当你达到角色等级 5 时，你还始终保有{@spell 植物滋长|XPHB}法术，并可以同样的方式施放它。"
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Fey Tormentor",
+			"name": "精类折磨者",
+			"source": "DnDBeyondDrops",
+			"page": "2026-08-13",
+			"category": "G",
+			"prerequisite": [
+				{
+					"level": 4,
+					"feat": [
+						"精类契约|dndbeyonddrops"
+					]
+				}
+			],
+			"ability": [
+				{
+					"choose": {
+						"from": [
+							"int",
+							"wis",
+							"cha"
+						]
+					}
+				}
+			],
+			"additionalSpells": [
+				{
+					"prepared": {
+						"_": {
+							"daily": {
+								"1": [
+									"脆弱诅咒|xphb"
+								]
+							}
+						}
+					},
+					"ability": "inherit"
+				}
+			],
+			"entries": [
+				"你获得以下增益。",
+				{
+					"ENG_name": "Faerie Time Warp",
+					"type": "entries",
+					"name": "妖精时滞",
+					"entries": [
+						"以{@variantrule 附赠动作|XPHB}，选择你 60 尺内可见的多至三个生物。每个目标进行一次感知豁免（DC 8，加上此专长所提升属性的调整值与你的{@variantrule 熟练|XPHB|熟练加值}）。豁免失败的目标{@variantrule 速度|XPHB}降低 10 尺，且 AC 受到 -2 减值，持续至你的下个回合结束。",
+						"一旦使用了此增益，你在完成一次{@variantrule 长休|XPHB}前无法再次使用。"
+					]
+				},
+				{
+					"ENG_name": "Hag's Hex",
+					"type": "entries",
+					"name": "鬼婆巫咒",
+					"entries": [
+						"你始终保有{@spell 脆弱诅咒|XPHB}法术。你可以不消耗法术位施放它一次，并在完成一次{@variantrule 长休|XPHB}后恢复以该方式施放它的能力。你也可以使用你拥有的任意法术位来施放它。该法术的施法属性即此专长所提升的属性。",
+						"当你达到角色等级 5 时，你还始终保有{@spell 降咒|XPHB}法术，并可以同样的方式施放它。"
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Infernal Bulwark",
+			"name": "地狱壁垒",
+			"source": "DnDBeyondDrops",
+			"page": "2026-05-07",
+			"category": "G",
+			"prerequisite": [
+				{
+					"level": 4,
+					"feat": [
+						"地狱契约|dndbeyonddrops"
+					]
+				}
+			],
+			"ability": [
+				{
+					"choose": {
+						"from": [
+							"con",
+							"cha"
+						]
+					}
+				}
+			],
+			"additionalSpells": [
+				{
+					"ability": "cha",
+					"prepared": {
+						"_": {
+							"daily": {
+								"1": [
+									"黯冰狱铠|xphb"
+								]
+							}
+						}
+					}
+				}
+			],
+			"entries": [
+				"你获得以下增益。",
+				{
+					"ENG_name": "Devil's Flesh",
+					"type": "entries",
+					"name": "魔鬼之肤",
+					"entries": [
+						"你的皮肤增厚，呈现出鳞片般的粗革质感。当你未穿着护甲或未持握{@item 盾牌|XPHB}时，你的基础{@variantrule 护甲等级|XPHB}等于 10，加上你的敏捷调整值，再加上此专长所提升属性的调整值。"
+					]
+				},
+				{
+					"ENG_name": "Infernal Protection",
+					"type": "entries",
+					"name": "地狱庇护",
+					"entries": [
+						"你始终保有{@spell 黯冰狱铠|XPHB}法术。你可以不消耗法术位施放它一次，并在完成一次{@variantrule 长休|XPHB}后恢复以该方式施放它的能力。当你以此特性不消耗法术位施放它时，你施放的是其 2 环版本，且造成火焰伤害而非寒冷伤害。你也可以使用你拥有的任意相应等级的法术位来施放它。魅力是你施展此法术的施法属性。"
+					]
+				},
+				{
+					"ENG_name": "Vengeful Surge",
+					"type": "entries",
+					"name": "复仇涌动",
+					"entries": [
+						"每当一个你 60 尺内可见的生物强迫你进行豁免检定且你豁免成功时，你可以采取{@variantrule 反应|XPHB}对该生物造成{@damage 1d10}点火焰伤害。",
+						"你可以使用此增益的次数等于你的{@variantrule 熟练|XPHB|熟练加值}，并在完成一次{@variantrule 长休|XPHB}后恢复所有已耗用的次数。"
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Infernal Dragoon",
+			"name": "地狱龙骑兵",
+			"source": "DnDBeyondDrops",
+			"page": "2026-05-07",
+			"category": "G",
+			"prerequisite": [
+				{
+					"level": 4,
+					"feat": [
+						"地狱契约|dndbeyonddrops"
+					]
+				}
+			],
+			"ability": [
+				{
+					"choose": {
+						"from": [
+							"con",
+							"cha"
+						]
+					}
+				}
+			],
+			"additionalSpells": [
+				{
+					"ability": "cha",
+					"prepared": {
+						"_": {
+							"daily": {
+								"1": [
+									"魔化武器|xphb"
+								]
+							}
+						}
+					}
+				}
+			],
+			"entries": [
+				"你获得以下增益。",
+				{
+					"ENG_name": "Devilish Aura",
+					"type": "entries",
+					"name": "魔鬼灵气",
+					"entries": [
+						"你与魔鬼势力的密切关联令他者不安。你可以采取{@action 魔法|XPHB}动作，以自身为源展现一片 30 尺{@variantrule 光环 [效应区域]|XPHB|光环}的恐惧灵气。该区域内由你选择的每个生物进行一次魅力豁免（DC 8，加上此专长所提升属性的调整值与你的{@variantrule 熟练|XPHB|熟练加值}）。豁免失败者陷入{@condition 恐慌|XPHB}状态，持续至其下个回合结束。豁免成功的生物不受影响，且在 24 小时内免疫此能力。"
+					]
+				},
+				{
+					"ENG_name": "Devil's Favor",
+					"type": "entries",
+					"name": "魔鬼眷顾",
+					"entries": [
+						"你可以祈求你的地狱庇护主相助。当你进行{@variantrule D20 检定|XPHB}时，你可以为该掷骰加上 +2 加值。一旦使用了此增益，你在完成一次{@variantrule 长休|XPHB}前无法再次使用。"
+					]
+				},
+				{
+					"ENG_name": "Diabolic Empowerment",
+					"type": "entries",
+					"name": "魔鬼赋权",
+					"entries": [
+						"你始终保有{@spell 魔化武器|XPHB}法术。你可以不消耗法术位施放它一次，并在完成一次{@variantrule 长休|XPHB}后恢复以该方式施放它的能力。当你以此特性不消耗法术位施放它时，该次施放的法术持续时间变为 8 小时。你也可以使用你拥有的任意相应等级的法术位来施放它。魅力是你施展此法术的施法属性。"
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Infernal Pact",
+			"name": "地狱契约",
+			"source": "DnDBeyondDrops",
+			"page": "2026-05-07",
+			"category": "PPact",
+			"prerequisite": [
+				{
+					"exclusiveFeatCategory": [
+						"PPact"
+					]
+				}
+			],
+			"skillProficiencies": [
+				{
+					"deception": true
+				}
+			],
+			"resist": [
+				{
+					"choose": {
+						"from": [
+							"fire",
+							"poison"
+						]
+					}
+				}
+			],
+			"senses": [
+				{
+					"darkvision": 30
+				}
+			],
+			"entries": [
+				"你获得以下增益。",
+				{
+					"ENG_name": "Infernal Resistance",
+					"type": "entries",
+					"name": "地狱抗性",
+					"entries": [
+						"你获得火焰伤害或毒素伤害的{@variantrule 抗性|XPHB}（在选择此专长时决定）。"
+					]
+				},
+				{
+					"ENG_name": "Infernal Sight",
+					"type": "entries",
+					"name": "地狱视觉",
+					"entries": [
+						"你获得 30 尺的{@sense 黑暗视觉|XPHB}。此{@sense 黑暗视觉|XPHB}不受魔法{@variantrule 黑暗|XPHB}的阻碍。"
+					]
+				},
+				{
+					"ENG_name": "Silver-Tongued",
+					"type": "entries",
+					"name": "巧舌如簧",
+					"entries": [
+						"你获得{@skill 欺瞒|XPHB}技能的熟练项。"
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Pack Fighting",
+			"name": "结群作战",
+			"source": "DnDBeyondDrops",
+			"page": "2026-07-02",
+			"category": "FS",
+			"prerequisite": [
+				{
+					"feature": [
+						"战斗风格"
+					]
+				}
+			],
+			"entries": [
+				"当你以武器或{@variantrule 徒手打击|XPHB}对一生物进行近战攻击时，若至少一名你的盟友位于该生物 5 尺内且未陷入{@condition 失能|XPHB}状态，则你的伤害掷骰获得 +1 加值。若该生物 5 尺内至少有一名同样拥有此专长且未陷入{@condition 失能|XPHB}状态的盟友，此加值提升为 +2。"
+			]
+		},
+		{
+			"ENG_name": "Prone Fighting",
+			"name": "倒地作战",
+			"source": "DnDBeyondDrops",
+			"page": "2026-07-02",
+			"category": "FS",
+			"prerequisite": [
+				{
+					"feature": [
+						"战斗风格"
+					]
+				}
+			],
+			"entries": [
+				"当你处于{@condition 倒地|XPHB}状态时，你不会因{@condition 倒地|XPHB}状态而在攻击检定上具有{@variantrule 劣势|XPHB}，且{@condition 倒地|XPHB}状态也不会使针对你的攻击检定具有{@variantrule 优势|XPHB}。"
+			]
+		},
+		{
+			"ENG_name": "Shifting Combatant",
+			"name": "游走斗士",
+			"source": "DnDBeyondDrops",
+			"page": "2026-07-02",
+			"category": "G",
+			"prerequisite": [
+				{
+					"level": 4,
+					"feature": [
+						"武器精通"
+					]
+				}
+			],
+			"ability": [
+				{
+					"choose": {
+						"from": [
+							"str",
+							"dex"
+						]
+					}
+				}
+			],
+			"entries": [
+				"你获得以下增益。",
+				{
+					"ENG_name": "Domino Strike",
+					"type": "entries",
+					"name": "连击推撞",
+					"entries": [
+						"当你以武器命中一生物并启动\"推离\"精通属性将该生物推入一个被大型或更小生物占据的空间时，你可以令这些生物相撞。每个生物进行一次敏捷豁免（DC 8，加上此专长所提升属性的调整值与你的{@variantrule 熟练|XPHB|熟练加值}），豁免失败者受到{@damage 1d10}点钝击伤害。"
+					]
+				},
+				{
+					"ENG_name": "Fearless Leap",
+					"type": "entries",
+					"name": "无畏跃击",
+					"entries": [
+						"当你进行{@variantrule 跳远|XPHB}且在起跳前立即移动了至少 10 尺，并落在距两名或更多敌人 5 尺内的空间时，针对你的攻击检定具有{@variantrule 劣势|XPHB}，持续至你的下个回合开始。"
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "Tactical Combatant",
+			"name": "战术斗士",
+			"source": "DnDBeyondDrops",
+			"page": "2026-07-02",
+			"category": "G",
+			"prerequisite": [
+				{
+					"level": 4,
+					"ability": [
+						{
+							"str": 13
+						}
+					]
+				},
+				{
+					"level": 4,
+					"ability": [
+						{
+							"dex": 13
+						}
+					]
+				}
+			],
+			"ability": [
+				{
+					"choose": {
+						"from": [
+							"str",
+							"dex"
+						]
+					}
+				}
+			],
+			"entries": [
+				"你获得以下增益。",
+				{
+					"ENG_name": "Buffering Strike",
+					"type": "entries",
+					"name": "缓冲打击",
+					"entries": [
+						"当你以武器命中一生物时，你可以获得{@variantrule 临时生命值|XPHB}，其数量等于该武器伤害骰掷出的总数。一旦使用了此增益，你在进行{@variantrule 先攻|XPHB}掷骰或完成一次{@variantrule 短休|XPHB|短}或{@variantrule 长休|XPHB}前无法再次使用。"
+					]
+				},
+				{
+					"ENG_name": "Honed Instincts",
+					"type": "entries",
+					"name": "敏锐本能",
+					"entries": [
+						"当你的一次属性检定失败时，你可以掷{@dice 1d6}并将掷出的数字加到该属性检定上，从而有可能将其转为成功。一旦使用了此增益，你在进行{@variantrule 先攻|XPHB}掷骰或完成一次{@variantrule 短休|XPHB|短}或{@variantrule 长休|XPHB}前无法再次使用。"
+					]
+				}
+			]
+		}
+	],
+	"spell": [
+		{
+			"ENG_name": "Astral Flood",
+			"name": "星界之潮",
+			"source": "DnDBeyondDrops",
+			"page": "2026-05-07",
+			"level": 3,
+			"school": "V",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "cone",
+				"distance": {
+					"type": "feet",
+					"amount": 30
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true,
+				"m": "一份水与银粉的混合物"
+			},
+			"duration": [
+				{
+					"type": "instant"
+				}
+			],
+			"entries": [
+				"你从星界海引导能量，以自身为源释放出一股魔法洪流，形成 30 尺{@variantrule 锥状 [效应区域]|XPHB|锥状}。{@variantrule 锥状 [效应区域]|XPHB|锥状}内的每个生物进行一次敏捷豁免，豁免失败者受到{@damage 4d10}点寒冷或光耀伤害（施放此法术时选择），豁免成功则伤害减半。豁免失败的目标还会依你所选的伤害类型承受以下额外效应：",
+				{
+					"type": "list",
+					"style": "list-hang-notitle",
+					"items": [
+						{
+							"ENG_name": "Cold Damage",
+							"type": "item",
+							"name": "寒冷伤害",
+							"entries": [
+								"在你的下个回合结束前，目标进行的下一次{@variantrule D20 检定|XPHB}具有{@variantrule 劣势|XPHB}。"
+							]
+						},
+						{
+							"ENG_name": "Radiant Damage",
+							"type": "item",
+							"name": "光耀伤害",
+							"entries": [
+								"目标陷入{@condition 目盲|XPHB}状态，持续至你的下个回合结束。"
+							]
+						}
+					]
+				}
+			],
+			"entriesHigherLevel": [
+				{
+					"ENG_name": "Using a Higher-Level Spell Slot",
+					"type": "entries",
+					"name": "升环施法",
+					"entries": [
+						"每使用比 3 环高一环的法术位，伤害便提高{@dice 1d10}。"
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "吟游诗人",
+						"source": "XPHB",
+						"ENG_name": "Bard"
+					},
+					{
+						"name": "牧师",
+						"source": "XPHB",
+						"ENG_name": "Cleric"
+					},
+					{
+						"name": "术士",
+						"source": "XPHB",
+						"ENG_name": "Sorcerer"
+					},
+					{
+						"name": "魔契师",
+						"source": "XPHB",
+						"ENG_name": "Warlock"
+					},
+					{
+						"name": "法师",
+						"source": "XPHB",
+						"ENG_name": "Wizard"
+					}
+				]
+			},
+			"damageInflict": [
+				"cold",
+				"radiant"
+			],
+			"conditionInflict": [
+				"blinded"
+			],
+			"savingThrow": [
+				"dexterity"
+			]
+		},
+		{
+			"ENG_name": "Buzzing Bee",
+			"name": "蜂鸣蜂",
+			"source": "DnDBeyondDrops",
+			"page": "2026-05-07",
+			"level": 1,
+			"school": "C",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "feet",
+					"amount": 120
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true,
+				"m": "少量蜂蜜"
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "minute",
+						"amount": 1
+					},
+					"concentration": true
+				}
+			],
+			"entries": [
+				"你唤出一只喧闹的幽灵蜜蜂，以施法距离内你可见的一生物为目标。蜜蜂围绕目标盘旋，用响亮的嗡鸣干扰它。法术持续期间，目标的感知（{@skill 察觉|XPHB}）检定、敏捷（{@skill 隐匿|XPHB}）检定，以及为维持{@status 专注|XPHB}而进行的体质豁免均具有{@variantrule 劣势|XPHB}。此外，目标无法从{@condition 隐形|XPHB}状态中获益。",
+				"蜜蜂随目标移动，只要目标仍在你 120 尺内，便在其 3 尺内盘旋。法术结束时，或目标移出施法距离时，蜜蜂消失。"
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "德鲁伊",
+						"source": "XPHB",
+						"ENG_name": "Druid"
+					},
+					{
+						"name": "游侠",
+						"source": "XPHB",
+						"ENG_name": "Ranger"
+					},
+					{
+						"name": "术士",
+						"source": "XPHB",
+						"ENG_name": "Sorcerer"
+					},
+					{
+						"name": "法师",
+						"source": "XPHB",
+						"ENG_name": "Wizard"
+					}
+				]
+			},
+			"savingThrow": [
+				"constitution"
+			],
+			"miscTags": [
+				"SGT"
+			]
+		},
+		{
+			"ENG_name": "Conjure Tools",
+			"name": "咒唤工具",
+			"source": "DnDBeyondDrops",
+			"page": "2026-09-03",
+			"level": 2,
+			"school": "C",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "feet",
+					"amount": 30
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "hour",
+						"amount": 8
+					}
+				}
+			],
+			"entries": [
+				"此法术创造出一套由你选择的{@item 工匠工具|XPHB}。你拥有这些工具的熟练项。法术持续时间结束时，工具消失，但由这些工具创造或改造的物品会保留下来。若你再次施放此法术，或工具距你超过 10 尺，法术提前结束。"
+			],
+			"entriesHigherLevel": [
+				{
+					"ENG_name": "Using a Higher-Level Spell Slot",
+					"type": "entries",
+					"name": "升环施法",
+					"entries": [
+						"若以 3 环法术位施放，在用这些工具制作非魔法物品时，你计算所需时间的效率相当于两名角色。"
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "吟游诗人",
+						"source": "XPHB",
+						"ENG_name": "Bard"
+					},
+					{
+						"name": "游侠",
+						"source": "XPHB",
+						"ENG_name": "Ranger"
+					},
+					{
+						"name": "法师",
+						"source": "XPHB",
+						"ENG_name": "Wizard"
+					},
+					{
+						"name": "奇械师",
+						"source": "EFA",
+						"ENG_name": "Artificer"
+					}
+				]
+			}
+		},
+		{
+			"ENG_name": "Feign Interest",
+			"name": "佯装专心",
+			"source": "DnDBeyondDrops",
+			"page": "2026-09-03",
+			"level": 1,
+			"school": "I",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "self"
+				}
+			},
+			"components": {
+				"v": true
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "hour",
+						"amount": 1
+					}
+				}
+			],
+			"entries": [
+				"此法术深受学徒与学生们的喜爱。法术持续期间，你看上去全神贯注、听得入迷。而在幻象背后，你可以打盹、想别的事，或任由思绪神游。",
+				"一生物可以采取{@action 搜索|XPHB}动作来评估你的精神状态，并以一次对抗你法术豁免 DC 的感知（{@skill 洞悉|XPHB}）检定成功来看穿你的专注是伪装的。若一生物识破了幻象的本质，它便会看到你真实的神态。"
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "法师",
+						"source": "XPHB",
+						"ENG_name": "Wizard"
+					}
+				]
+			}
+		},
+		{
+			"ENG_name": "Insidious Rhythm",
+			"name": "狡诈之音",
+			"source": "DnDBeyondDrops",
+			"page": "2026-05-07",
+			"level": 1,
+			"school": "E",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "feet",
+					"amount": 120
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "minute",
+						"amount": 1
+					},
+					"concentration": true
+				}
+			],
+			"entries": [
+				"施法距离内你可见的一生物（由你选择）听见一段萦绕心头却又朗朗上口的曲调，在其脑海中不断重复。目标必须通过一次感知豁免，否则其智力检定以及为维持{@status 专注|XPHB}而进行的体质豁免均具有{@variantrule 劣势|XPHB}。在目标每个回合结束时，它重复该豁免，成功则法术对其自行结束。"
+			],
+			"entriesHigherLevel": [
+				{
+					"ENG_name": "Using a Higher-Level Spell Slot",
+					"type": "entries",
+					"name": "升环施法",
+					"entries": [
+						"每使用比 1 环高一环的法术位，你便可以多指定一个目标生物。"
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "吟游诗人",
+						"source": "XPHB",
+						"ENG_name": "Bard"
+					}
+				]
+			},
+			"savingThrow": [
+				"constitution",
+				"wisdom"
+			],
+			"miscTags": [
+				"SCT",
+				"SGT"
+			]
+		},
+		{
+			"ENG_name": "Leomund's Lamentable Belaborment",
+			"name": "李欧蒙的无意义讨论",
+			"source": "DnDBeyondDrops",
+			"page": "2026-05-07",
+			"level": 6,
+			"school": "E",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "feet",
+					"amount": 30
+				}
+			},
+			"components": {
+				"v": true
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "minute",
+						"amount": 1
+					}
+				}
+			],
+			"entries": [
+				"你发表一段精辟或煽动性的言论，比如对附近一座城镇政局的论断。以施法距离内你选择的一点为中心、半径 10 尺{@variantrule 球状 [效应区域]|XPHB|球状}内的每个生物必须通过一次智力豁免，否则陷入{@condition 魅惑|XPHB}状态，持续至法术结束。任何不与你共享语言、或智力值低于 3 的生物自动通过该豁免。",
+				"在陷入{@condition 魅惑|XPHB}状态期间，目标必须将它的回合用于讨论或争论你的言论的利弊。法术持续期间，目标{@variantrule 速度|XPHB}为 0，并且相对于除你和受此法术影响的其他目标以外的所有人而言，处于{@condition 目盲|XPHB}和{@condition 耳聋|XPHB}状态。",
+				"在目标每个回合结束时，它重复该豁免，成功则法术对其自行结束。"
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "吟游诗人",
+						"source": "XPHB",
+						"ENG_name": "Bard"
+					},
+					{
+						"name": "术士",
+						"source": "XPHB",
+						"ENG_name": "Sorcerer"
+					},
+					{
+						"name": "法师",
+						"source": "XPHB",
+						"ENG_name": "Wizard"
+					}
+				]
+			},
+			"savingThrow": [
+				"intelligence"
+			]
+		},
+		{
+			"ENG_name": "Pinky Swear",
+			"name": "勾指起誓",
+			"source": "DnDBeyondDrops",
+			"page": "2026-09-03",
+			"level": 2,
+			"school": "A",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "hour",
+						"amount": 24
+					}
+				}
+			],
+			"entries": [
+				"你触碰一生物，并许下一个不超过 25 个字的、你誓言恪守的承诺。",
+				"法术持续期间，若你明知故犯地违背承诺，1 英里内的目标会立即知晓你的违约，且你开始{@hazard 燃烧|XPHB}，在你每个回合开始时受到 1 点火焰伤害，而非正常的燃烧伤害。"
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "吟游诗人",
+						"source": "XPHB",
+						"ENG_name": "Bard"
+					},
+					{
+						"name": "圣武士",
+						"source": "XPHB",
+						"ENG_name": "Paladin"
+					},
+					{
+						"name": "法师",
+						"source": "XPHB",
+						"ENG_name": "Wizard"
+					}
+				]
+			},
+			"damageInflict": [
+				"fire"
+			]
+		},
+		{
+			"ENG_name": "Quick Clothier",
+			"name": "快手裁缝",
+			"source": "DnDBeyondDrops",
+			"page": "2026-09-03",
+			"level": 1,
+			"school": "T",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true,
+				"m": "一套服装"
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "hour",
+						"amount": 24
+					}
+				}
+			],
+			"entries": [
+				"你改变一套未被他人穿着的非魔法服装的外观。你可以决定服装的颜色、样式、装饰与形态，但你无法变出价值超过 15 GP 的衣物。例如，你可以把一件破旧的{@item 法袍|XPHB}变成{@item 高档服装|XPHB}，反之亦然。法术持续时间结束时，被改变的服装恢复原形。"
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "吟游诗人",
+						"source": "XPHB",
+						"ENG_name": "Bard"
+					},
+					{
+						"name": "法师",
+						"source": "XPHB",
+						"ENG_name": "Wizard"
+					},
+					{
+						"name": "奇械师",
+						"source": "EFA",
+						"ENG_name": "Artificer"
+					}
+				]
+			}
+		},
+		{
+			"ENG_name": "Searing Orb",
+			"name": "炽耀珠",
+			"source": "DnDBeyondDrops",
+			"page": "2026-06-04",
+			"level": 2,
+			"school": "V",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "feet",
+					"amount": 60
+				}
+			},
+			"components": {
+				"s": true,
+				"m": "金属碎屑与一撮磷"
+			},
+			"duration": [
+				{
+					"type": "instant"
+				}
+			],
+			"entries": [
+				"你创造出一颗脉动的能量球，掷向施法距离内的一生物。对目标进行一次远程法术攻击。命中时，目标受到{@damage 3d4}点光耀伤害。无论命中与否，能量球随即在一道闪光中爆裂。目标及其 10 尺内的每个生物进行一次体质豁免。豁免失败的生物陷入{@condition 目盲|XPHB}状态，持续至其下个回合结束。"
+			],
+			"entriesHigherLevel": [
+				{
+					"ENG_name": "Using a Higher-Level Spell Slot",
+					"type": "entries",
+					"name": "升环施法",
+					"entries": [
+						"每使用比 2 环高一环的法术位，伤害便提高{@dice 1d4}。"
+					]
+				}
+			],
+			"classes": {
+				"fromClassListVariant": [
+					{
+						"name": "牧师",
+						"source": "XPHB",
+						"definedInSource": "DnDBeyondDrops",
+						"ENG_name": "Cleric"
+					},
+					{
+						"name": "圣武士",
+						"source": "XPHB",
+						"definedInSource": "DnDBeyondDrops",
+						"ENG_name": "Paladin"
+					}
+				]
+			},
+			"damageInflict": [
+				"radiant"
+			],
+			"conditionInflict": [
+				"blinded"
+			],
+			"spellAttack": [
+				"R"
+			],
+			"savingThrow": [
+				"constitution"
+			]
+		},
+		{
+			"ENG_name": "Sticks to Snakes",
+			"name": "化杖为蛇",
+			"source": "DnDBeyondDrops",
+			"page": "2026-05-07",
+			"level": 4,
+			"school": "T",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "feet",
+					"amount": 90
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true,
+				"m": "一小块树皮与数枚蛇鳞"
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "minute",
+						"amount": 1
+					},
+					"concentration": true
+				}
+			],
+			"entries": [
+				"你可以选择施法距离内可见的多至四根不长于{@item 长棍|XPHB}的非魔法木棍（或类似的非魔法木件，如{@item 火把|XPHB|火把}、{@item 矛|XPHB|矛}等），将它们变形为蛇。正握持着被指定物体的生物可以进行一次魅力豁免，成功则阻止该物体变形。每个变形后的目标使用{@creature 毒蛇|XMM}的数据块。",
+				"这些蛇对你和你的盟友而言均为{@variantrule 友好【态度】|XPHB|友好}。在战斗中，它们与你共享{@variantrule 先攻|XPHB}计数，并紧随你的回合之后行动。",
+				"法术结束前，若你以此法术创造的生物位于你 500 尺内，你可以用{@variantrule 附赠动作|XPHB}以心灵命令它（若你控制多个生物，你可以同时命令其中任意几个，向每一个下达相同命令）。若你不下达命令，该生物会采取{@action 回避|XPHB}动作，且只为躲避伤害而移动。当该生物的{@variantrule 生命值|XPHB}降至 0 时，它变回物体形态，且剩余的伤害延续到该形态上。"
+			],
+			"entriesHigherLevel": [
+				{
+					"ENG_name": "Using a Higher-Level Spell Slot",
+					"type": "entries",
+					"name": "升环施法",
+					"entries": [
+						"每使用比 4 环高一环的法术位，你便可以多指定两个物体。"
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "牧师",
+						"source": "XPHB",
+						"ENG_name": "Cleric"
+					},
+					{
+						"name": "德鲁伊",
+						"source": "XPHB",
+						"ENG_name": "Druid"
+					},
+					{
+						"name": "游侠",
+						"source": "XPHB",
+						"ENG_name": "Ranger"
+					}
+				]
+			},
+			"savingThrow": [
+				"charisma"
+			],
+			"miscTags": [
+				"SGT",
+				"UBA"
+			]
+		},
+		{
+			"ENG_name": "Tortoise Shell",
+			"name": "龟甲术",
+			"source": "DnDBeyondDrops",
+			"page": "2026-06-04",
+			"level": 2,
+			"school": "A",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "minute",
+						"amount": 1
+					},
+					"concentration": true
+				}
+			],
+			"entries": [
+				"你触碰一名自愿生物。法术结束前，只要目标待在原地，其皮肤便会硬化成龟甲，且目标 AC 获得 +3 加值。若目标使用其动作、附赠动作、反应或移动来移动，该加值改为 +1，持续至其下个回合开始。"
+			],
+			"classes": {
+				"fromClassListVariant": [
+					{
+						"name": "德鲁伊",
+						"source": "XPHB",
+						"definedInSource": "DnDBeyondDrops",
+						"ENG_name": "Druid"
+					},
+					{
+						"name": "游侠",
+						"source": "XPHB",
+						"definedInSource": "DnDBeyondDrops",
+						"ENG_name": "Ranger"
+					},
+					{
+						"name": "奇械师",
+						"source": "EFA",
+						"definedInSource": "DnDBeyondDrops",
+						"ENG_name": "Artificer"
+					}
+				]
+			},
+			"miscTags": [
+				"MAC"
+			]
+		},
+		{
+			"ENG_name": "Void Star",
+			"name": "虚空之星",
+			"source": "DnDBeyondDrops",
+			"page": "2026-06-04",
+			"level": 7,
+			"school": "N",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "feet",
+					"amount": 120
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true,
+				"m": "一块陨石碎片"
+			},
+			"duration": [
+				{
+					"type": "instant"
+				}
+			],
+			"entries": [
+				"你召唤出一颗暗星碎片，射向施法距离内你可见的一生物。对目标进行一次远程法术攻击。命中时，目标受到{@damage 6d12}点暗蚀伤害。无论命中与否，目标在其下个回合结束时都会受到{@damage 3d12}点暗蚀伤害，而你恢复等同该伤害数值的{@variantrule 生命值|XPHB}。"
+			],
+			"entriesHigherLevel": [
+				{
+					"ENG_name": "Using a Higher-Level Spell Slot",
+					"type": "entries",
+					"name": "升环施法",
+					"entries": [
+						"每使用比 7 环高一环的法术位，两部分伤害（初始与后续）均提高{@dice 1d12}。"
+					]
+				}
+			],
+			"classes": {
+				"fromClassListVariant": [
+					{
+						"name": "魔契师",
+						"source": "XPHB",
+						"definedInSource": "DnDBeyondDrops",
+						"ENG_name": "Warlock"
+					},
+					{
+						"name": "法师",
+						"source": "XPHB",
+						"definedInSource": "DnDBeyondDrops",
+						"ENG_name": "Wizard"
+					}
+				]
+			},
+			"damageInflict": [
+				"necrotic"
+			],
+			"spellAttack": [
+				"R"
+			],
+			"miscTags": [
+				"HL",
+				"SGT"
+			]
+		}
+	],
+	"item": [
+		{
+			"ENG_name": "Alarm Pylon",
+			"name": "警报立柱",
+			"source": "DnDBeyondDrops",
+			"page": "2026-08-13",
+			"rarity": "uncommon",
+			"wondrous": true,
+			"entries": [
+				"这根 5 尺高的石柱由石头制成，上面刻有符文。你可以采取{@action 魔法|XPHB}动作，触碰符文并指定下列触发条件之一，以启动立柱：",
+				{
+					"type": "list",
+					"items": [
+						"一生物或物品施放特定学派的法术。",
+						"一生物受到 5 点或更多伤害。",
+						"一物体受到 10 点或更多伤害。"
+					]
+				},
+				"在立柱启动期间，若所选触发条件发生在立柱 300 尺内，立柱便会发出 10 秒的鸣响警报，最远 300 尺外都能听见。",
+				"你可以采取{@action 魔法|XPHB}动作关闭立柱。"
+			]
+		},
+		{
+			"ENG_name": "Amulet of Retributive Healing",
+			"name": "报偿疗伤护符",
+			"source": "DnDBeyondDrops",
+			"page": "2026-06-04",
+			"rarity": "rare",
+			"reqAttune": true,
+			"wondrous": true,
+			"recharge": "dawn",
+			"rechargeAmount": "{@dice 1d3}",
+			"charges": 3,
+			"entries": [
+				"此护符拥有 3 点充能，并在每天黎明恢复{@dice 1d3}点已耗用的充能。当你为另一生物恢复{@variantrule 生命值|XPHB}时，你可以消耗 1 点充能，来恢复等量的{@variantrule 生命值|XPHB}。"
+			]
+		},
+		{
+			"ENG_name": "Eternal Chalk",
+			"name": "永恒粉笔",
+			"source": "DnDBeyondDrops",
+			"page": "2026-06-04",
+			"rarity": "common",
+			"wondrous": true,
+			"entries": [
+				"一支永恒粉笔在正常使用中永不断裂或磨损。使用这支粉笔时，你可以选择其划痕的颜色，以及划痕是否发出微光。你用这支粉笔留下的任何划痕，在 7 天内除你之外的任何人都无法擦除。"
+			]
+		},
+		{
+			"ENG_name": "Goggles of Foe-Finding",
+			"name": "索敌目镜",
+			"source": "DnDBeyondDrops",
+			"page": "2026-07-02",
+			"rarity": "rare",
+			"reqAttune": true,
+			"wondrous": true,
+			"entries": [
+				"当你戴着这副目镜时，你的武器远程攻击无视{@variantrule 掩护|XPHB|半掩护}和{@variantrule 掩护|XPHB|四分之三掩护}。"
+			]
+		},
+		{
+			"ENG_name": "Silencing Satchel",
+			"name": "噤声挎包",
+			"source": "DnDBeyondDrops",
+			"page": "2026-08-13",
+			"rarity": "uncommon",
+			"wondrous": true,
+			"recharge": "dawn",
+			"rechargeAmount": "{@dice 1d3}",
+			"charges": 3,
+			"entries": [
+				"这个魔法挎包拥有 3 点充能，并在每天黎明恢复{@dice 1d3}点已耗用的充能。你可以采取{@action 魔法|XPHB}动作，消耗 1 点充能并收紧挎包的束绳，对距你 60 尺内一可见生物施加一道噤声巫咒。目标必须通过一次 DC 15 魅力豁免，否则被诅咒 1 分钟。被诅咒期间，目标的嘴被封死，无法施放任何带言语成分的法术，也无法饮用药水或进食饮水。目标在其每个回合结束时进行一次 DC 15 魅力豁免，成功则提前结束诅咒。"
+			]
+		},
+		{
+			"ENG_name": "Stormwalker's Cloak",
+			"name": "风暴行者斗篷",
+			"source": "DnDBeyondDrops",
+			"page": "2026-07-02",
+			"rarity": "rare",
+			"reqAttune": true,
+			"wondrous": true,
+			"recharge": "dawn",
+			"rechargeAmount": 3,
+			"charges": 3,
+			"entries": [
+				"穿着这件斗篷时，你获得以下增益。",
+				{
+					"ENG_name": "Shocking Feedback",
+					"type": "entries",
+					"name": "震击反噬",
+					"entries": [
+						"这件斗篷拥有 3 点充能，并在每天黎明恢复所有已耗用的充能。你可以消耗 1 点充能，从斗篷施放{@spell 炼狱叱喝|XPHB}（DC 13），且该法术造成由你选择的闪电或雷鸣伤害，而非平常的火焰伤害。"
+					]
+				},
+				{
+					"ENG_name": "Storm Resistance",
+					"type": "entries",
+					"name": "风暴抗性",
+					"entries": [
+						"你拥有闪电和雷鸣伤害的{@variantrule 抗性|XPHB}。"
+					]
+				}
+			],
+			"attachedSpells": {
+				"charges": {
+					"1": [
+						"炼狱叱喝"
+					]
+				}
+			}
+		},
+		{
+			"ENG_name": "Sync Ring",
+			"name": "同步戒指",
+			"source": "DnDBeyondDrops",
+			"page": "2026-08-13",
+			"type": "RG|XDMG",
+			"rarity": "uncommon",
+			"reqAttune": true,
+			"entries": [
+				"当你与这枚戒指{@variantrule 同调|XPHB}时，选择一本你正触碰的空白书。此后，每当你用戴着戒指的手书写时，你的笔迹便会魔法性地出现在所选书中。魔法文字（如从{@item 法术卷轴|XDMG}抄录的法术，或为{@spell 守卫刻文|XPHB}法术描画的刻文）会被逐字转录，但转录内容是非魔法的。",
+				"若书中不再剩余空白页，或该书与你身处不同位面超过 24 小时，你与戒指的{@variantrule 同调|XPHB}结束。"
+			]
+		},
+		{
+			"ENG_name": "Unraveling Cloak",
+			"name": "解线斗篷",
+			"source": "DnDBeyondDrops",
+			"page": "2026-08-13",
+			"rarity": "common",
+			"wondrous": true,
+			"entries": [
+				"当你采取{@action 魔法|XPHB}动作解开这件斗篷兜帽上的纽扣后，无论你走到哪里，斗篷的织物都会在你身后解线，留下一根连绵不断的线。其他生物只有采取{@action 搜索|XPHB}动作寻找该线并成功通过一次 DC 15 感知（{@skill 察觉|XPHB}）检定，才能看见它。",
+				"在 100 英里后，或你采取{@action 魔法|XPHB}动作重新扣上斗篷后，斗篷停止解线。若你在斗篷解线期间传送，任何已解开的线都会立即损毁。"
+			]
+		},
+		{
+			"ENG_name": "Wand of Misdirection",
+			"name": "假象魔杖",
+			"source": "DnDBeyondDrops",
+			"page": "2026-08-13",
+			"type": "WD|XDMG",
+			"rarity": "rare",
+			"reqAttune": "由施法者",
+			"reqAttuneTags": [
+				{
+					"spellcasting": true
+				}
+			],
+			"recharge": "dawn",
+			"rechargeAmount": "{@dice 1d4}",
+			"charges": 4,
+			"entries": [
+				"这根魔杖拥有 4 点充能，并在每天黎明恢复{@dice 1d4}点已耗用的充能。持握魔杖时，你可以消耗 1 点充能，从杖中施放{@spell 假象术|XPHB}。"
+			],
+			"attachedSpells": {
+				"charges": {
+					"1": [
+						"假象术"
+					]
+				}
+			}
+		}
+	],
+	"magicvariant": [
+		{
+			"ENG_name": "Climber's Ammunition",
+			"name": "攀登者弹药",
+			"type": "GV|XDMG",
+			"requires": [
+				{
+					"type": "A|XPHB"
+				},
+				{
+					"type": "AF|XDMG"
+				}
+			],
+			"ammo": true,
+			"inherits": {
+				"namePrefix": "攀登者",
+				"source": "DnDBeyondDrops",
+				"page": "2026-07-02",
+				"rarity": "uncommon",
+				"entries": [
+					"当你用这件魔法弹药命中一处坚实表面时，弹药会附着在该表面上，一条魔法绳索随之从其后方延展而出。绳索原地留存 1 小时，或直至你将其解除（无需动作）。它一次最多可承重 500 磅，超出此限即会断裂。绳索消失后，该弹药变为非魔法物品。",
+					"如果你用此弹药命中一生物，弹药会在撞击时立即断裂，且不对目标造成伤害。"
+				]
+			}
+		},
+		{
+			"ENG_name": "Salubrious Armor",
+			"name": "康健护甲",
+			"type": "GV|XDMG",
+			"requires": [
+				{
+					"ENG_name": "Plate Armor",
+					"name": "板甲",
+					"source": "XPHB"
+				},
+				{
+					"ENG_name": "Scale Mail",
+					"name": "鳞甲",
+					"source": "XPHB"
+				}
+			],
+			"inherits": {
+				"namePrefix": "康健",
+				"source": "DnDBeyondDrops",
+				"page": "2026-06-04",
+				"rarity": "rare",
+				"reqAttune": true,
+				"bonusAc": "+1",
+				"entries": [
+					"穿着这件护甲时，你的{@variantrule 护甲等级|XPHB}获得 {=bonusAc} 加值。每当你恢复{@variantrule 生命值|XPHB}时，护甲会泛出一抹红色，且此加值提升为 +2，持续至你的下个回合结束。"
+				]
+			}
+		}
+	],
+	"monster": [
+		{
+			"ENG_name": "Angel of Death",
+			"name": "死亡天使",
+			"source": "DnDBeyondDrops",
+			"page": "2026-06-04",
+			"size": [
+				"M"
+			],
+			"type": "celestial",
+			"alignment": [
+				"N"
+			],
+			"ac": [
+				19
+			],
+			"hp": {
+				"average": 187,
+				"formula": "25d8 + 75"
+			},
+			"speed": {
+				"walk": 60
+			},
+			"initiative": {
+				"proficiency": 1
+			},
+			"str": 22,
+			"dex": 22,
+			"con": 17,
+			"int": 16,
+			"wis": 20,
+			"cha": 15,
+			"save": {
+				"dex": "+11",
+				"wis": "+10"
+			},
+			"skill": {
+				"insight": "+10",
+				"perception": "+10"
+			},
+			"senses": [
+				"真实视觉 120 尺"
+			],
+			"passive": 20,
+			"resist": [
+				"bludgeoning",
+				"piercing",
+				"slashing"
+			],
+			"immune": [
+				"necrotic",
+				"radiant"
+			],
+			"conditionImmune": [
+				"exhaustion"
+			],
+			"languages": [
+				"全部；心灵感应 120 尺"
+			],
+			"cr": "14",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"死亡天使施展以下一道法术，无需材料成分并使用感知作为施法属性（法术豁免{@dc 18}）。"
+					],
+					"will": [
+						"{@spell 易容术|XPHB}（持续24小时）",
+						"{@spell 生物定位术|XPHB}"
+					],
+					"daily": {
+						"1e": [
+							"{@spell 死亡法阵|XPHB}",
+							"{@spell 位面转移|XPHB}",
+							"{@spell 律令死亡|XPHB}"
+						]
+					},
+					"ability": "wis",
+					"displayAs": "action"
+				},
+				{
+					"ENG_name": "Misty Step",
+					"name": "迷踪步",
+					"type": "spellcasting",
+					"headerEntries": [
+						"死亡天使施展{@spell 迷踪步|XPHB}，无需任何法术成分并使用与施法相同的施法属性。"
+					],
+					"will": [
+						"{@spell 迷踪步|XPHB}"
+					],
+					"ability": "wis",
+					"displayAs": "bonus",
+					"hidden": [
+						"will"
+					]
+				}
+			],
+			"trait": [
+				{
+					"ENG_name": "Magic Resistance",
+					"name": "魔法抗性",
+					"entries": [
+						"死亡天使在对抗法术和其他魔法效应的豁免检定上具有{@variantrule 优势|XPHB}。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"死亡天使进行三次灵魂镰刀攻击。"
+					]
+				},
+				{
+					"ENG_name": "Soul Scythe",
+					"name": "灵魂镰刀",
+					"entries": [
+						"{@atkr m,r} {@hit 11}，触及10尺或射程120尺。{@h}15（{@damage 2d8 + 6}）挥砍伤害外加13（{@damage 3d8}）暗蚀或光耀伤害（死亡天使自选）。若目标被此攻击将{@variantrule 生命值|XPHB}降至0，它将受以下效应影响。{@actSave con} {@dc 18}。{@actSaveFail} 目标死亡，其灵魂被囚入死亡天使的镰刀。在死亡天使被摧毁（从而释放镰刀中所有被囚灵魂）之前，该目标无法被复活。"
+					]
+				}
+			],
+			"environment": [
+				"any"
+			],
+			"treasure": [
+				"武备"
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/tokens/Angel of Death.webp"
+			},
+			"foundryTokenScale": 1.3,
+			"traitTags": [
+				"Magic Resistance"
+			],
+			"senseTags": [
+				"U"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"TP",
+				"XX"
+			],
+			"damageTags": [
+				"N",
+				"R",
+				"S"
+			],
+			"damageTagsSpell": [
+				"N",
+				"Y"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"MA",
+				"RA",
+				"RCH"
+			],
+			"savingThrowForced": [
+				"constitution"
+			],
+			"savingThrowForcedSpell": [
+				"constitution"
+			],
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Angel of Obsession",
+			"name": "执念天使",
+			"source": "DnDBeyondDrops",
+			"page": "2026-06-04",
+			"size": [
+				"M"
+			],
+			"type": "celestial",
+			"alignment": [
+				"L",
+				"E"
+			],
+			"ac": [
+				17
+			],
+			"hp": {
+				"average": 110,
+				"formula": "17d8 + 34"
+			},
+			"speed": {
+				"walk": 40,
+				"fly": 40
+			},
+			"initiative": {
+				"proficiency": 1
+			},
+			"str": 20,
+			"dex": 14,
+			"con": 15,
+			"int": 12,
+			"wis": 18,
+			"cha": 10,
+			"save": {
+				"str": "+8",
+				"con": "+5"
+			},
+			"skill": {
+				"athletics": "+8",
+				"perception": "+7"
+			},
+			"senses": [
+				"真实视觉 120 尺"
+			],
+			"passive": 17,
+			"immune": [
+				"poison",
+				"radiant"
+			],
+			"conditionImmune": [
+				"poisoned"
+			],
+			"languages": [
+				"全部；心灵感应 120 尺"
+			],
+			"cr": "6",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"执念天使施展以下一道法术，无需材料成分并使用感知作为施法属性（法术豁免{@dc 15}）："
+					],
+					"will": [
+						"{@spell 易容术|XPHB}（持续24小时）",
+						"{@spell 生物定位术|XPHB}"
+					],
+					"ability": "wis",
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"ENG_name": "Magic Resistance",
+					"name": "魔法抗性",
+					"entries": [
+						"执念天使在对抗法术和其他魔法效应的豁免检定上具有{@variantrule 优势|XPHB}。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"执念天使进行两次攻击，可任意组合使用啃咬、矛或光耀射线。"
+					]
+				},
+				{
+					"ENG_name": "Bite",
+					"name": "啃咬",
+					"entries": [
+						"{@atkr m} {@hit 8}，触及5尺。{@h}12（{@damage 2d6 + 5}）穿刺伤害外加7（{@damage 2d6}）光耀伤害。"
+					]
+				},
+				{
+					"ENG_name": "Spear",
+					"name": "矛",
+					"entries": [
+						"{@atkr m} {@hit 8}，触及10尺。{@h}14（{@damage 2d8 + 5}）穿刺伤害。若目标为大型或更小的生物，则其被沿直线推离执念天使至多15尺。"
+					]
+				},
+				{
+					"ENG_name": "Radiant Ray",
+					"name": "光耀射线",
+					"entries": [
+						"{@atkr r} {@hit 7}，射程60尺。{@h}14（{@damage 3d6 + 4}）光耀伤害，且目标的{@variantrule 速度|XPHB}降低10尺，持续至其下个回合结束。"
+					]
+				},
+				{
+					"ENG_name": "Overwhelming Presence {@recharge}",
+					"name": "压倒性存在{@recharge}",
+					"entries": [
+						"{@actSave cha} {@dc 15}，执念天使120尺内可见一点为中心、半径10尺{@variantrule 球状 [效应区域]|XPHB|球状}内的每名敌人。{@actSaveFail} 10（{@damage 3d6}）光耀伤害，且目标陷入{@condition 倒地|XPHB}和{@condition 震慑|XPHB}状态，持续至执念天使的下个回合结束。{@actSaveSuccess} 仅半伤。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Warding Bond (1/Day)",
+					"name": "守护之链（1/日）",
+					"entries": [
+						"执念天使可以选择其30尺内可见的一生物作为其守护对象。该目标作为执念天使的守护对象，直至其死亡，或直至执念天使使用此{@variantrule 附赠动作|XPHB}选择另一守护对象。当执念天使处于该守护对象10尺内时，守护对象的豁免检定获得 +4 加值。"
+					]
+				}
+			],
+			"reaction": [
+				{
+					"ENG_name": "Warding Parry",
+					"name": "守护格挡",
+					"entries": [
+						"{@actTrigger} 执念天使的守护对象在其10尺内成为一次近战或远程攻击的目标。{@actResponse} 该守护对象AC加4，且若引发此反应的攻击者在其触及范围内，执念天使对其发动一次矛攻击。"
+					]
+				}
+			],
+			"environment": [
+				"any"
+			],
+			"treasure": [
+				"武备"
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/tokens/Angel of Obsession.webp"
+			},
+			"foundryTokenScale": 2.1,
+			"attachedItems": [
+				"矛|xphb"
+			],
+			"traitTags": [
+				"Magic Resistance"
+			],
+			"senseTags": [
+				"U"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"TP",
+				"XX"
+			],
+			"damageTags": [
+				"P",
+				"R"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"AOE",
+				"MA",
+				"MLW",
+				"RA",
+				"RCH"
+			],
+			"savingThrowForced": [
+				"charisma"
+			],
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Angel of Slaughter",
+			"name": "屠戮天使",
+			"source": "DnDBeyondDrops",
+			"page": "2026-06-04",
+			"size": [
+				"H"
+			],
+			"type": "celestial",
+			"alignment": [
+				"N",
+				"E"
+			],
+			"ac": [
+				21
+			],
+			"hp": {
+				"average": 475,
+				"formula": "38d12 + 228"
+			},
+			"speed": {
+				"walk": 50,
+				"fly": {
+					"number": 50,
+					"condition": "(悬浮)"
+				},
+				"canHover": true
+			},
+			"initiative": {
+				"proficiency": 1
+			},
+			"str": 28,
+			"dex": 22,
+			"con": 22,
+			"int": 12,
+			"wis": 22,
+			"cha": 12,
+			"save": {
+				"str": "+17",
+				"wis": "+14"
+			},
+			"skill": {
+				"athletics": "+17",
+				"perception": "+14"
+			},
+			"senses": [
+				"真实视觉 120 尺"
+			],
+			"passive": 24,
+			"resist": [
+				"bludgeoning",
+				"piercing",
+				"slashing"
+			],
+			"immune": [
+				"necrotic",
+				"radiant"
+			],
+			"conditionImmune": [
+				"charmed",
+				"exhaustion",
+				"frightened",
+				"paralyzed",
+				"petrified",
+				"prone",
+				"stunned"
+			],
+			"languages": [
+				"全部；心灵感应 120"
+			],
+			"cr": "25",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"屠戮天使施展以下一道法术，无需材料成分并使用感知作为施法属性（法术豁免{@dc 22}）："
+					],
+					"will": [
+						"{@spell 形体变化|XPHB}（仅野兽或类人生物形态，不从法术获得临时生命值，且维持法术无需专注或临时生命值）"
+					],
+					"daily": {
+						"1e": [
+							"{@spell 操控天气|XPHB}",
+							"{@spell 位面转移|XPHB}"
+						]
+					},
+					"ability": "wis",
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"ENG_name": "Legendary Resistance (4/Day)",
+					"name": "传奇抗性（4/日）",
+					"entries": [
+						"若屠戮天使的一次豁免检定失败，它可以选择改为成功。"
+					]
+				},
+				{
+					"ENG_name": "Magic Resistance",
+					"name": "魔法抗性",
+					"entries": [
+						"屠戮天使在对抗法术和其他魔法效应的豁免检定上具有{@variantrule 优势|XPHB}。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"屠戮天使进行两次吞没猛击攻击，并使用投掷。"
+					]
+				},
+				{
+					"ENG_name": "Engulfing Slam",
+					"name": "吞没猛击",
+					"entries": [
+						"{@atkr m} {@hit 17}，触及20尺。{@h}20（{@damage 2d10 + 9}）挥砍伤害外加13（{@damage 2d12}）光耀伤害。若目标为大型或更小的生物，其被拖入屠戮天使的空间并陷入{@condition 受擒|XPHB}状态（逃脱{@dc 19}）。受{@condition 受擒|XPHB}期间，目标陷入{@condition 束缚|XPHB}状态。屠戮天使移动时，被{@condition 受擒|XPHB}的目标随之移动，且不消耗额外移动距离。屠戮天使以此动作最多可同时{@condition 受擒|XPHB}三个生物。"
+					]
+				},
+				{
+					"ENG_name": "Fling",
+					"name": "投掷",
+					"entries": [
+						"屠戮天使将一个被其{@condition 受擒|XPHB}的大型或更小生物掷向其30尺内一个不在空中的可见空间。{@actSave dex} {@dc 25}，被掷生物与落点空间内的每个生物。{@actSaveFail} 17（{@damage 5d6}）钝击伤害，且目标陷入{@condition 倒地|XPHB}状态。{@actSaveSuccess} 仅半伤。"
+					]
+				}
+			],
+			"legendaryActionsLair": 4,
+			"legendary": [
+				{
+					"ENG_name": "Fling",
+					"name": "投掷",
+					"entries": [
+						"屠戮天使使用投掷。在其下个回合开始前，屠戮天使无法再次使用此动作。"
+					]
+				},
+				{
+					"ENG_name": "Spin and Slam",
+					"name": "旋身猛击",
+					"entries": [
+						"屠戮天使移动至多其{@variantrule 速度|XPHB}的一半，并进行一次吞没猛击攻击。"
+					]
+				},
+				{
+					"ENG_name": "Whirlwind of Death",
+					"name": "死亡旋风",
+					"entries": [
+						"{@actSave dex} {@dc 25}，以屠戮天使为源的10尺{@variantrule 光环 [效应区域]|XPHB|光环}内的每个生物。{@actSaveFail} 33（{@damage 6d10}）暗蚀伤害，且目标在屠戮天使的下个回合结束前无法恢复{@variantrule 生命值|XPHB}。{@actSaveSuccess} 仅半伤。{@actSaveSuccessOrFail} 在其下个回合开始前，屠戮天使无法再次使用此动作。"
+					]
+				}
+			],
+			"legendaryGroup": {
+				"ENG_name": "Angel of Slaughter",
+				"name": "屠戮天使",
+				"source": "DnDBeyondDrops"
+			},
+			"environment": [
+				"any"
+			],
+			"treasure": [
+				"武备"
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/tokens/Angel of Slaughter.webp"
+			},
+			"foundryTokenScale": 1.4,
+			"traitTags": [
+				"Legendary Resistances",
+				"Magic Resistance"
+			],
+			"senseTags": [
+				"U"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"TP",
+				"XX"
+			],
+			"damageTags": [
+				"B",
+				"N",
+				"R",
+				"S"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"MA",
+				"RCH"
+			],
+			"conditionInflict": [
+				"grappled",
+				"prone",
+				"restrained"
+			],
+			"savingThrowForced": [
+				"dexterity"
+			],
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Angel of Vengeance",
+			"name": "复仇天使",
+			"source": "DnDBeyondDrops",
+			"page": "2026-06-04",
+			"size": [
+				"L"
+			],
+			"type": "celestial",
+			"alignment": [
+				"C",
+				"E"
+			],
+			"ac": [
+				18
+			],
+			"hp": {
+				"average": 130,
+				"formula": "20d10 + 20"
+			},
+			"speed": {
+				"walk": 40,
+				"fly": 40
+			},
+			"initiative": {
+				"proficiency": 1
+			},
+			"str": 20,
+			"dex": 16,
+			"con": 12,
+			"int": 16,
+			"wis": 12,
+			"cha": 14,
+			"save": {
+				"con": "+5"
+			},
+			"skill": {
+				"athletics": "+9"
+			},
+			"senses": [
+				"真实视觉 120 尺"
+			],
+			"passive": 11,
+			"immune": [
+				"radiant"
+			],
+			"languages": [
+				"全部；心灵感应 120 尺"
+			],
+			"cr": "9",
+			"spellcasting": [
+				{
+					"ENG_name": "Spellcasting",
+					"name": "施法",
+					"type": "spellcasting",
+					"headerEntries": [
+						"复仇天使施展以下一道法术，无需任何法术成分并使用智力作为施法属性（法术豁免{@dc 15}）："
+					],
+					"will": [
+						"{@spell 形体变化|XPHB}（仅类人生物形态，不从法术获得临时生命值，且维持法术无需专注或临时生命值）",
+						"{@spell 生物定位术|XPHB}"
+					],
+					"daily": {
+						"1": [
+							"{@spell 位面转移|XPHB}"
+						]
+					},
+					"ability": "int",
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"ENG_name": "Magic Resistance",
+					"name": "魔法抗性",
+					"entries": [
+						"复仇天使在对抗法术和其他魔法效应的豁免检定上具有{@variantrule 优势|XPHB}。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"复仇天使进行三次环击攻击。它可以将其中一次攻击替换为使用不眨之眼。"
+					]
+				},
+				{
+					"ENG_name": "Ring",
+					"name": "环击",
+					"entries": [
+						"{@atkr m} {@hit 9}，触及10尺。{@h}14（{@damage 2d8 + 5}）钝击伤害。若目标为大型或更小的生物，其被五道环之一{@condition 受擒|XPHB}（逃脱{@dc 15}），且受{@condition 受擒|XPHB}期间陷入{@condition 束缚|XPHB}状态。"
+					]
+				},
+				{
+					"ENG_name": "Cone of Retribution {@recharge 5}",
+					"name": "报应之锥{@recharge 5}",
+					"entries": [
+						"{@actSave wis} {@dc 15}，90尺{@variantrule 锥状 [效应区域]|XPHB|锥状}内的每名敌人。{@actSaveFail} 18（{@damage 4d8}）光耀伤害，且目标陷入{@condition 失能|XPHB}状态，持续至其下个回合结束。{@actSaveSuccess} 仅半伤。"
+					]
+				},
+				{
+					"ENG_name": "Unblinking Eye",
+					"name": "不眨之眼",
+					"entries": [
+						"{@actSave cha} {@dc 15}，被复仇天使{@condition 受擒|XPHB}的一生物。{@actSaveFail} 28（{@damage 8d6}）心灵伤害。{@actSaveSuccess} 半伤。"
+					]
+				}
+			],
+			"environment": [
+				"any"
+			],
+			"treasure": [
+				"武备"
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/tokens/Angel of Vengeance.webp"
+			},
+			"foundryTokenScale": 1.3,
+			"traitTags": [
+				"Magic Resistance"
+			],
+			"senseTags": [
+				"U"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"TP",
+				"XX"
+			],
+			"damageTags": [
+				"B",
+				"R",
+				"Y"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"MA",
+				"RCH"
+			],
+			"conditionInflict": [
+				"grappled",
+				"incapacitated"
+			],
+			"savingThrowForced": [
+				"charisma",
+				"wisdom"
+			],
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Bondbeast",
+			"name": "羁绊兽",
+			"source": "DnDBeyondDrops",
+			"page": "2026-09-03",
+			"size": [
+				"S"
+			],
+			"type": "monstrosity",
+			"alignment": [
+				"U"
+			],
+			"ac": [
+				13
+			],
+			"hp": {
+				"average": 84,
+				"formula": "13d6 + 39"
+			},
+			"speed": {
+				"walk": 30,
+				"climb": 30
+			},
+			"str": 12,
+			"dex": 17,
+			"con": 16,
+			"int": 8,
+			"wis": 14,
+			"cha": 10,
+			"save": {
+				"dex": "+5"
+			},
+			"skill": {
+				"perception": "+4",
+				"stealth": "+5"
+			},
+			"senses": [
+				"黑暗视觉 60 尺"
+			],
+			"passive": 14,
+			"languages": [
+				"通用语"
+			],
+			"cr": "4",
+			"trait": [
+				{
+					"ENG_name": "Desperate Attacks",
+					"name": "殊死攻击",
+					"entries": [
+						"若羁绊兽的联结施法者位于其10尺内且处于{@status 浴血|XPHB}状态，羁绊兽的攻击检定具有{@variantrule 优势|XPHB}。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"羁绊兽进行两次啃咬攻击。"
+					]
+				},
+				{
+					"ENG_name": "Bite",
+					"name": "啃咬",
+					"entries": [
+						"{@atkr m} {@hit 5}，触及5尺。{@h}10（{@damage 2d6 + 3}）穿刺伤害，且目标陷入{@condition 中毒|XPHB}状态，持续至羁绊兽的下个回合开始。以此方式陷入{@condition 中毒|XPHB}期间，目标对抗来自羁绊兽联结施法者的法术及其他魔法效应的豁免检定具有{@variantrule 劣势|XPHB}，且联结施法者对{@condition 中毒|XPHB}目标进行的法术攻击检定具有{@variantrule 优势|XPHB}。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Cunning Action",
+					"name": "灵巧动作",
+					"entries": [
+						"羁绊兽采取{@action 疾走|XPHB}、{@action 撤离|XPHB}或{@action 躲藏|XPHB}动作。"
+					]
+				}
+			],
+			"reaction": [
+				{
+					"ENG_name": "Deflection",
+					"name": "偏转",
+					"entries": [
+						"{@actTrigger} 一次攻击检定命中羁绊兽的联结施法者，且该联结施法者位于羁绊兽10尺内。{@actResponse} 将引发此反应的攻击伤害降低8（{@dice 1d10 + 3}）。"
+					]
+				}
+			],
+			"environment": [
+				"any"
+			],
+			"senseTags": [
+				"D"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"P"
+			],
+			"miscTags": [
+				"MA"
+			],
+			"conditionInflict": [
+				"poisoned"
+			],
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Ice Elemental",
+			"name": "寒冰元素",
+			"source": "DnDBeyondDrops",
+			"page": "2026-07-02",
+			"size": [
+				"L"
+			],
+			"type": "elemental",
+			"alignment": [
+				"N"
+			],
+			"ac": [
+				15
+			],
+			"hp": {
+				"average": 102,
+				"formula": "12d10 + 36"
+			},
+			"speed": {
+				"walk": 30,
+				"swim": 30
+			},
+			"str": 18,
+			"dex": 10,
+			"con": 16,
+			"int": 8,
+			"wis": 12,
+			"cha": 6,
+			"senses": [
+				"黑暗视觉 60 尺"
+			],
+			"passive": 11,
+			"resist": [
+				"bludgeoning",
+				"piercing",
+				"slashing"
+			],
+			"immune": [
+				"cold",
+				"poison"
+			],
+			"conditionImmune": [
+				"exhaustion",
+				"paralyzed",
+				"petrified",
+				"poisoned",
+				"unconscious"
+			],
+			"languages": [
+				"原初语（水族语，风族语）"
+			],
+			"cr": "6",
+			"trait": [
+				{
+					"ENG_name": "Aversion to Fire",
+					"name": "畏火",
+					"entries": [
+						"若寒冰元素受到火焰伤害，其尖刺形态特性在下个回合不生效，且其攻击检定与属性检定具有{@variantrule 劣势|XPHB}，持续至其下个回合结束。"
+					]
+				},
+				{
+					"ENG_name": "Piercing Form",
+					"name": "尖刺形态",
+					"entries": [
+						"在每个自身回合开始时，寒冰元素对距其5尺内的任何生物造成5（{@damage 1d10}）穿刺伤害。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"寒冰元素进行两次寒冰之爪攻击。"
+					]
+				},
+				{
+					"ENG_name": "Ice Claw",
+					"name": "寒冰之爪",
+					"entries": [
+						"{@atkr m} {@hit 7}，触及10尺。{@h}11（{@damage 2d6 + 4}）挥砍伤害外加7（{@damage 2d6}）寒冷伤害。"
+					]
+				},
+				{
+					"ENG_name": "Shard Spray {@recharge 4}",
+					"name": "碎冰飞射{@recharge 4}",
+					"entries": [
+						"{@actSave dex} {@dc 14}，60尺{@variantrule 锥状 [效应区域]|XPHB|锥状}内的每个生物。{@actSaveFail} 11（{@damage 2d10}）穿刺伤害外加10（{@damage 3d6}）寒冷伤害，且该生物的{@variantrule 速度|XPHB}降低10尺，持续至其下个回合结束。{@actSaveSuccess} 仅半伤。"
+					]
+				}
+			],
+			"environment": [
+				"arctic",
+				"mountain"
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/tokens/Ice Elemental.webp"
+			},
+			"foundryTokenScale": 1.4,
+			"senseTags": [
+				"D"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"AQ",
+				"AU",
+				"P"
+			],
+			"damageTags": [
+				"C",
+				"P",
+				"S"
+			],
+			"miscTags": [
+				"MA",
+				"RCH"
+			],
+			"savingThrowForced": [
+				"dexterity"
+			],
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Mageguard Sphere",
+			"name": "法卫士球体",
+			"source": "DnDBeyondDrops",
+			"page": "2026-09-03",
+			"size": [
+				"T"
+			],
+			"type": "construct",
+			"alignment": [
+				"U"
+			],
+			"ac": [
+				14
+			],
+			"hp": {
+				"average": 42,
+				"formula": "12d4 + 12"
+			},
+			"speed": {
+				"walk": 10,
+				"fly": {
+					"number": 40,
+					"condition": "(悬浮)"
+				},
+				"canHover": true
+			},
+			"str": 4,
+			"dex": 16,
+			"con": 13,
+			"int": 6,
+			"wis": 10,
+			"cha": 6,
+			"senses": [
+				"黑暗视觉 60 尺"
+			],
+			"passive": 10,
+			"immune": [
+				"poison"
+			],
+			"conditionImmune": [
+				"charmed",
+				"exhaustion",
+				"frightened",
+				"paralyzed",
+				"petrified",
+				"poisoned"
+			],
+			"languages": [
+				"通用语"
+			],
+			"cr": "2",
+			"trait": [
+				{
+					"ENG_name": "Magic Resistance",
+					"name": "魔法抗性",
+					"entries": [
+						"法卫士球体在对抗法术和其他魔法效应的豁免检定上具有{@variantrule 优势|XPHB}。"
+					]
+				},
+				{
+					"ENG_name": "Spell Storing",
+					"name": "法术存储",
+					"entries": [
+						"与法卫士球体联结的施法者可以令其储存一个 2 环或更低的法术。为此，该联结施法者必须在距球体 5 尺内时将法术施放在球体上。该法术不产生效应，而是被储存于球体中。储存新法术时，此前储存的任何法术都会失去。球体可以施放所储存的法术并沿用原施法者设定的任何参数，无需法术成分并使用该施法者的施法属性。随后所储存的法术失去。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"法卫士球体进行两次力场迸发攻击。"
+					]
+				},
+				{
+					"ENG_name": "Force Burst",
+					"name": "力场迸发",
+					"entries": [
+						"{@atkr m,r} {@hit 5}，触及5尺或射程60尺。{@h}12（{@damage 2d8 + 3}）力场伤害。"
+					]
+				}
+			],
+			"reaction": [
+				{
+					"ENG_name": "Magical Redirection",
+					"name": "法术偏转",
+					"entries": [
+						"{@actTrigger} 一个法术或其他魔法效应以联结施法者为目标，且该联结施法者位于法卫士球体10尺内。{@actResponse} 法卫士球体改为成为目标。若被偏转的法术或魔法效应消耗了法术位，法卫士球体还每法术位恢复 1 {@variantrule 生命值|XPHB|生命值}。"
+					]
+				}
+			],
+			"environment": [
+				"any"
+			],
+			"traitTags": [
+				"Magic Resistance"
+			],
+			"senseTags": [
+				"D"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"O"
+			],
+			"miscTags": [
+				"MA",
+				"RA"
+			],
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Magiplasm",
+			"name": "魔浆怪",
+			"source": "DnDBeyondDrops",
+			"page": "2026-09-03",
+			"size": [
+				"M"
+			],
+			"type": "ooze",
+			"alignment": [
+				"U"
+			],
+			"ac": [
+				10
+			],
+			"hp": {
+				"average": 150,
+				"formula": "20d8 + 60"
+			},
+			"speed": {
+				"walk": 30,
+				"climb": 30
+			},
+			"str": 20,
+			"dex": 10,
+			"con": 17,
+			"int": 6,
+			"wis": 12,
+			"cha": 6,
+			"save": {
+				"con": "+7",
+				"wis": "+5"
+			},
+			"senses": [
+				"盲视 60 尺"
+			],
+			"passive": 11,
+			"immune": [
+				"acid"
+			],
+			"conditionImmune": [
+				"charmed",
+				"deafened",
+				"exhaustion",
+				"grappled",
+				"prone",
+				"restrained"
+			],
+			"languages": [
+				"能理解以任意语言下达的命令但无法说话"
+			],
+			"cr": "9",
+			"trait": [
+				{
+					"ENG_name": "Amorphous",
+					"name": "无定形",
+					"entries": [
+						"魔浆怪可以穿过窄至 1 寸的空间，且无需消耗额外移动距离。"
+					]
+				},
+				{
+					"ENG_name": "Spider Climb",
+					"name": "蛛行",
+					"entries": [
+						"魔浆怪可以攀爬困难表面（包括沿天花板），且无需进行属性检定。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"魔浆怪进行两次猛击攻击，并使用闷扼。"
+					]
+				},
+				{
+					"ENG_name": "Slam",
+					"name": "猛击",
+					"entries": [
+						"{@atkr m} {@hit 9}，触及5尺。{@h}14（{@damage 2d8 + 5}）钝击伤害外加4（{@damage 1d8}）强酸伤害。"
+					]
+				},
+				{
+					"ENG_name": "Smother",
+					"name": "闷扼",
+					"entries": [
+						"{@actSave str} {@dc 17}，5尺内的一中型或更小生物。{@actSaveFail} 目标受到22（{@damage 5d8}）强酸伤害并陷入{@condition 受擒|XPHB}状态（逃脱{@dc 17}）。擒抱结束前，目标陷入{@condition 目盲|XPHB}和{@condition 束缚|XPHB}状态、正在窒息，且在其每个回合开始时受到9（{@damage 1d8 + 5}）强酸伤害。魔浆怪一次只能闷扼一个生物。"
+					]
+				}
+			],
+			"reaction": [
+				{
+					"ENG_name": "Transfer Magic",
+					"name": "魔法转移",
+					"entries": [
+						"{@actTrigger} 魔浆怪正在闷扼一生物，并受到一个 5 环或更低法术或魔法效应的伤害。{@actResponse} 被吞没的目标受到等量伤害，而魔浆怪将来自引发此反应的法术或魔法效应的伤害降为 0。"
+					]
+				}
+			],
+			"environment": [
+				"any"
+			],
+			"traitTags": [
+				"Amorphous",
+				"Spider Climb"
+			],
+			"senseTags": [
+				"B"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"CS",
+				"X"
+			],
+			"damageTags": [
+				"A",
+				"B"
+			],
+			"miscTags": [
+				"MA"
+			],
+			"conditionInflict": [
+				"grappled"
+			],
+			"savingThrowForced": [
+				"strength"
+			],
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Magma Elemental",
+			"name": "熔岩元素",
+			"source": "DnDBeyondDrops",
+			"page": "2026-07-02",
+			"size": [
+				"L"
+			],
+			"type": "elemental",
+			"alignment": [
+				"N"
+			],
+			"ac": [
+				13
+			],
+			"hp": {
+				"average": 102,
+				"formula": "12d10 + 36"
+			},
+			"speed": {
+				"walk": 30,
+				"burrow": 30
+			},
+			"str": 18,
+			"dex": 14,
+			"con": 16,
+			"int": 8,
+			"wis": 10,
+			"cha": 8,
+			"senses": [
+				"黑暗视觉 60 尺"
+			],
+			"passive": 10,
+			"resist": [
+				"bludgeoning",
+				"cold",
+				"piercing",
+				"slashing"
+			],
+			"immune": [
+				"fire",
+				"poison"
+			],
+			"conditionImmune": [
+				"exhaustion",
+				"grappled",
+				"paralyzed",
+				"petrified",
+				"poisoned",
+				"prone",
+				"restrained",
+				"unconscious"
+			],
+			"languages": [
+				"原初语（火族语，土族语）"
+			],
+			"cr": "6",
+			"trait": [
+				{
+					"ENG_name": "Aversion to Cold",
+					"name": "畏寒",
+					"entries": [
+						"若熔岩元素受到寒冷伤害，其移动距离降低 10 尺，持续至其下个回合结束，且其高热灵气特性在下个回合不生效。"
+					]
+				},
+				{
+					"ENG_name": "Earth Passage",
+					"name": "穿地",
+					"entries": [
+						"熔岩元素可以掘穴穿过非魔法、未加工的泥土与石头，并在其后留下直径 5 尺的通道。"
+					]
+				},
+				{
+					"ENG_name": "Heat Aura",
+					"name": "高热灵气",
+					"entries": [
+						"在熔岩元素的每个回合结束时，以其为源的 5 尺{@variantrule 光环 [效应区域]|XPHB|光环}内的每个生物受到7（{@damage 2d6}）火焰伤害。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"熔岩元素进行两次{@hazard 燃烧|XPHB}猛击攻击。"
+					]
+				},
+				{
+					"ENG_name": "Burning Slam",
+					"name": "燃烧猛击",
+					"entries": [
+						"{@atkr m} {@hit 7}，触及10尺。{@h}12（{@damage 2d6 + 5}）钝击伤害外加7（{@damage 2d6}）火焰伤害。"
+					]
+				},
+				{
+					"ENG_name": "Roiling Lava {@recharge 4}",
+					"name": "翻涌熔岩{@recharge 4}",
+					"entries": [
+						"{@actSave dex} {@dc 14}，熔岩元素120尺内可见一点为中心、半径20尺{@variantrule 球状 [效应区域]|XPHB|球状}内的每个生物。{@actSaveFail} 18（{@damage 4d8}）火焰伤害。{@actSaveSuccess} 半伤。"
+					]
+				}
+			],
+			"environment": [
+				"mountain"
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/tokens/Magma Elemental.webp"
+			},
+			"foundryTokenScale": 1.4,
+			"senseTags": [
+				"D"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"IG",
+				"P",
+				"T"
+			],
+			"damageTags": [
+				"B",
+				"F"
+			],
+			"miscTags": [
+				"AOE",
+				"MA",
+				"RCH"
+			],
+			"savingThrowForced": [
+				"dexterity"
+			],
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Mud Elemental",
+			"name": "泥浆元素",
+			"source": "DnDBeyondDrops",
+			"page": "2026-07-02",
+			"size": [
+				"L"
+			],
+			"type": "elemental",
+			"alignment": [
+				"N"
+			],
+			"ac": [
+				14
+			],
+			"hp": {
+				"average": 82,
+				"formula": "11d10 + 22"
+			},
+			"speed": {
+				"walk": 40,
+				"swim": 40
+			},
+			"str": 18,
+			"dex": 14,
+			"con": 14,
+			"int": 8,
+			"wis": 10,
+			"cha": 8,
+			"senses": [
+				"黑暗视觉 60 尺"
+			],
+			"passive": 10,
+			"resist": [
+				"bludgeoning",
+				"cold",
+				"fire",
+				"piercing",
+				"slashing"
+			],
+			"immune": [
+				"poison"
+			],
+			"conditionImmune": [
+				"exhaustion",
+				"grappled",
+				"paralyzed",
+				"poisoned",
+				"prone",
+				"restrained",
+				"unconscious"
+			],
+			"languages": [
+				"原初语（水族语，土族语）"
+			],
+			"cr": "6",
+			"trait": [
+				{
+					"ENG_name": "Aversion to Cold and Fire",
+					"name": "畏寒惧火",
+					"entries": [
+						"若泥浆元素受到寒冷或火焰伤害，其{@variantrule 速度|XPHB}变为 0，且在下个回合结束前无法使用吞没。不过，此期间被泥浆元素{@condition 受擒|XPHB}的生物为挣脱擒抱而进行的属性检定同样具有{@variantrule 劣势|XPHB}。"
+					]
+				},
+				{
+					"ENG_name": "Mud Form",
+					"name": "泥浆形态",
+					"entries": [
+						"泥浆元素可以穿过窄至 1 尺的空间，且无需消耗额外移动距离。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"泥浆元素进行两次攻击，可任意组合使用粘黏猛击或泥浆喷射。"
+					]
+				},
+				{
+					"ENG_name": "Sticky Slam",
+					"name": "粘黏猛击",
+					"entries": [
+						"{@atkr m} {@hit 7}，触及10尺。{@h}14（{@damage 3d6 + 4}）钝击伤害。"
+					]
+				},
+				{
+					"ENG_name": "Jet",
+					"name": "泥浆喷射",
+					"entries": [
+						"{@atkr r} {@hit 7}，射程60尺。{@h}17（{@damage 3d8 + 4}）钝击伤害。若目标为大型或更小的生物，其陷入{@condition 倒地|XPHB}状态。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Engulf",
+					"name": "吞没",
+					"entries": [
+						"{@actSave str} {@dc 15}，10尺内的一中型或更小生物。{@actSaveFail} 目标被拖入泥浆元素的空间并陷入{@condition 受擒|XPHB}状态（逃脱{@dc 15}）。擒抱结束前，目标陷入{@condition 目盲|XPHB}和{@condition 束缚|XPHB}状态，且在其每个回合开始时受到10（{@damage 3d6}）钝击伤害。泥浆元素移动时，被{@condition 受擒|XPHB}的目标随之移动，且不消耗额外移动距离。泥浆元素以此{@variantrule 附赠动作|XPHB}最多可同时{@condition 受擒|XPHB}两个生物。"
+					]
+				}
+			],
+			"environment": [
+				"coastal",
+				"swamp"
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/tokens/Mud Elemental.webp"
+			},
+			"foundryTokenScale": 1.4,
+			"senseTags": [
+				"D"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"AQ",
+				"P",
+				"T"
+			],
+			"damageTags": [
+				"B"
+			],
+			"miscTags": [
+				"MA",
+				"RA",
+				"RCH"
+			],
+			"conditionInflict": [
+				"grappled",
+				"prone"
+			],
+			"savingThrowForced": [
+				"strength"
+			],
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Smoke Elemental",
+			"name": "烟雾元素",
+			"source": "DnDBeyondDrops",
+			"page": "2026-07-02",
+			"size": [
+				"L"
+			],
+			"type": "elemental",
+			"alignment": [
+				"N"
+			],
+			"ac": [
+				15
+			],
+			"hp": {
+				"average": 78,
+				"formula": "12d10 + 12"
+			},
+			"speed": {
+				"walk": 20,
+				"fly": {
+					"number": 90,
+					"condition": "(悬浮)"
+				},
+				"canHover": true
+			},
+			"str": 12,
+			"dex": 20,
+			"con": 12,
+			"int": 8,
+			"wis": 10,
+			"cha": 6,
+			"senses": [
+				"黑暗视觉 60 尺"
+			],
+			"passive": 10,
+			"resist": [
+				"bludgeoning",
+				"piercing",
+				"slashing"
+			],
+			"immune": [
+				"fire",
+				"poison"
+			],
+			"conditionImmune": [
+				"exhaustion",
+				"grappled",
+				"paralyzed",
+				"petrified",
+				"poisoned",
+				"prone",
+				"restrained",
+				"unconscious"
+			],
+			"languages": [
+				"原初语（风族语，火族语）"
+			],
+			"cr": "6",
+			"trait": [
+				{
+					"ENG_name": "Aversion to Wind",
+					"name": "畏风",
+					"entries": [
+						"若烟雾元素在强风（如{@spell 造风术|XPHB}法术制造的强风）中开始其回合，它进行一次{@dc 10}体质豁免。豁免失败则烟雾元素陷入{@condition 失能|XPHB}状态，持续至其回合结束。"
+					]
+				},
+				{
+					"ENG_name": "Smoke Form",
+					"name": "烟雾形态",
+					"entries": [
+						"烟雾元素可以进入一生物的空间并停留其中。它可以穿过窄至 1 寸的空间，且无需消耗额外移动距离。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"烟雾元素进行两次烟雾卷须攻击。"
+					]
+				},
+				{
+					"ENG_name": "Smoky Tendril",
+					"name": "烟雾卷须",
+					"entries": [
+						"{@atkr m} {@hit 8}，触及15尺。{@h}8（{@damage 1d6 + 5}）钝击伤害外加2（{@damage 1d4}）火焰伤害，且目标陷入{@condition 目盲|XPHB}状态，持续至其下个回合结束。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Asphyxiate {@recharge 4}",
+					"name": "窒息{@recharge 4}",
+					"entries": [
+						"{@actSave con} {@dc 12}，烟雾元素空间内的一生物。{@actSaveFail} 14（{@damage 4d6}）火焰伤害，且目标获得 1 级{@condition 力竭|XPHB}。以此{@variantrule 附赠动作|XPHB}获得的所有{@condition 力竭|XPHB}等级在 1 分钟后移除。"
+					]
+				}
+			],
+			"environment": [
+				"desert",
+				"mountain"
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/tokens/Smoke Elemental.webp"
+			},
+			"foundryTokenScale": 1.4,
+			"senseTags": [
+				"D"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"AU",
+				"IG",
+				"P"
+			],
+			"damageTags": [
+				"B",
+				"F"
+			],
+			"miscTags": [
+				"MA",
+				"RCH"
+			],
+			"conditionInflict": [
+				"blinded",
+				"incapacitated"
+			],
+			"savingThrowForced": [
+				"constitution"
+			],
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Sovereign Ooze Lord",
+			"name": "主宰泥怪领主",
+			"source": "DnDBeyondDrops",
+			"page": "2026-08-13",
+			"size": [
+				"L"
+			],
+			"type": "ooze",
+			"alignment": [
+				"C",
+				"N"
+			],
+			"ac": [
+				14
+			],
+			"hp": {
+				"average": 119,
+				"formula": "14d10 + 42"
+			},
+			"speed": {
+				"walk": 30,
+				"climb": 30
+			},
+			"initiative": {
+				"proficiency": 1
+			},
+			"str": 18,
+			"dex": 10,
+			"con": 18,
+			"int": 12,
+			"wis": 14,
+			"cha": 10,
+			"save": {
+				"con": "+8"
+			},
+			"senses": [
+				"盲视 120 尺"
+			],
+			"passive": 12,
+			"conditionImmune": [
+				"charmed",
+				"deafened",
+				"exhaustion",
+				"grappled",
+				"incapacitated",
+				"prone",
+				"restrained",
+				"stunned"
+			],
+			"languages": [
+				"心灵感应 120 尺",
+				"能理解通用语但无法说话"
+			],
+			"cr": "9",
+			"trait": [
+				{
+					"ENG_name": "Amorphous",
+					"name": "无定形",
+					"entries": [
+						"泥怪可以穿过窄至 1 寸的空间，且无需消耗额外移动距离。"
+					]
+				},
+				{
+					"ENG_name": "Magic Resistance",
+					"name": "魔法抗性",
+					"entries": [
+						"泥怪在对抗法术和其他魔法效应的豁免检定上具有{@variantrule 优势|XPHB}。"
+					]
+				},
+				{
+					"ENG_name": "Merge",
+					"name": "融合",
+					"entries": [
+						"泥怪与距其 5 尺内的另一主宰泥怪领主在一段{@variantrule 短休|XPHB}期间内融合。当两只泥怪都完成该{@variantrule 短休|XPHB}时，它们融合为一只主宰泥怪君王。"
+					]
+				},
+				{
+					"ENG_name": "Spider Climb",
+					"name": "蛛行",
+					"entries": [
+						"泥怪可以攀爬困难表面（包括沿天花板），且无需进行属性检定。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"泥怪进行三次猛击攻击。"
+					]
+				},
+				{
+					"ENG_name": "Slam",
+					"name": "猛击",
+					"entries": [
+						"{@atkr m} {@hit 8}，触及10尺。{@h}17（{@damage 3d8 + 4}）钝击伤害外加7（{@damage 2d6}）力场伤害。"
+					]
+				},
+				{
+					"ENG_name": "Arcane Glob {@recharge 5}",
+					"name": "奥术球{@recharge 5}",
+					"entries": [
+						"{@actSave dex} {@dc 15}，泥怪90尺内可见一点为中心、半径30尺{@variantrule 球状 [效应区域]|XPHB|球状}内的每个生物。{@actSaveFail} 36（{@damage 8d8}）力场伤害，且目标陷入{@condition 目盲|XPHB}状态，持续至其下个回合结束。{@actSaveSuccess} 仅半伤。"
+					]
+				},
+				{
+					"ENG_name": "Shape-Shift",
+					"name": "变形",
+					"entries": [
+						"泥怪变形为貌似中型或更小类人生物或野兽的形态，同时保留其游戏数据，或者它变回其真实形态。它穿着或携带的任何装备不会随之变形。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Transformation (1/Day)",
+					"name": "转化（1/日）",
+					"entries": [
+						"{@actSave con} {@dc 15}，泥怪5尺内可见的一{@variantrule 生命值|XPHB}为 0 的生物。{@actSaveFail} 目标死亡。一分钟之后，该目标转化为主宰泥怪家臣，除非在这之前它被复活或泥怪被摧毁。只有{@spell 祈愿术|XPHB}法术可以逆转此转化。"
+					]
+				}
+			],
+			"environment": [
+				"urban"
+			],
+			"treasure": [
+				"任何"
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/tokens/Sovereign Ooze Lord.webp"
+			},
+			"foundryTokenScale": 1.4,
+			"traitTags": [
+				"Amorphous",
+				"Magic Resistance",
+				"Spider Climb"
+			],
+			"senseTags": [
+				"B"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"C",
+				"CS",
+				"TP"
+			],
+			"damageTags": [
+				"B",
+				"O"
+			],
+			"miscTags": [
+				"AOE",
+				"MA",
+				"RCH"
+			],
+			"conditionInflict": [
+				"blinded"
+			],
+			"savingThrowForced": [
+				"constitution",
+				"dexterity"
+			],
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Sovereign Ooze Monarch",
+			"name": "主宰泥怪君王",
+			"source": "DnDBeyondDrops",
+			"page": "2026-08-13",
+			"size": [
+				"H"
+			],
+			"type": "ooze",
+			"alignment": [
+				"C",
+				"E"
+			],
+			"ac": [
+				14
+			],
+			"hp": {
+				"average": 238,
+				"formula": "19d12 + 114"
+			},
+			"speed": {
+				"walk": 30,
+				"climb": 30
+			},
+			"initiative": {
+				"proficiency": 1
+			},
+			"str": 24,
+			"dex": 10,
+			"con": 22,
+			"int": 18,
+			"wis": 17,
+			"cha": 14,
+			"save": {
+				"con": "+12"
+			},
+			"senses": [
+				"盲视 120 尺"
+			],
+			"passive": 13,
+			"conditionImmune": [
+				"charmed",
+				"deafened",
+				"exhaustion",
+				"grappled",
+				"incapacitated",
+				"prone",
+				"restrained",
+				"stunned"
+			],
+			"languages": [
+				"心灵感应 120 尺",
+				"能理解通用语但无法说话"
+			],
+			"cr": "17",
+			"trait": [
+				{
+					"ENG_name": "Amorphous",
+					"name": "无定形",
+					"entries": [
+						"泥怪可以穿过窄至 1 寸的空间，且无需消耗额外移动距离。"
+					]
+				},
+				{
+					"ENG_name": "Magic Resistance",
+					"name": "魔法抗性",
+					"entries": [
+						"泥怪在对抗法术和其他魔法效应的豁免检定上具有{@variantrule 优势|XPHB}。"
+					]
+				},
+				{
+					"ENG_name": "Spider Climb",
+					"name": "蛛行",
+					"entries": [
+						"泥怪可以攀爬困难表面（包括沿天花板），且无需进行属性检定。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"泥怪进行三次猛击攻击。"
+					]
+				},
+				{
+					"ENG_name": "Slam",
+					"name": "猛击",
+					"entries": [
+						"{@atkr m} {@hit 13}，触及10尺。{@h}18（{@damage 2d10 + 7}）钝击伤害外加9（{@damage 2d8}）力场伤害。"
+					]
+				},
+				{
+					"ENG_name": "Arcane Glob {@recharge 5}",
+					"name": "奥术球{@recharge 5}",
+					"entries": [
+						"{@actSave dex} {@dc 20}，泥怪120尺内可见一点为中心、半径30尺{@variantrule 球状 [效应区域]|XPHB|球状}内的每个生物。{@actSaveFail} 45（{@damage 10d8}）力场伤害，且目标陷入{@condition 目盲|XPHB}状态，持续至其下个回合结束。{@actSaveSuccess} 仅半伤。"
+					]
+				},
+				{
+					"ENG_name": "Shape-Shift",
+					"name": "变形",
+					"entries": [
+						"泥怪变形为貌似中型或更小类人生物或野兽的形态，同时保留其游戏数据，或者它变回其真实形态。它穿着或携带的任何装备不会随之变形。"
+					]
+				}
+			],
+			"bonus": [
+				{
+					"ENG_name": "Transformation (1/Day)",
+					"name": "转化（1/日）",
+					"entries": [
+						"{@actSave con} {@dc 20}，泥怪5尺内可见的一{@variantrule 生命值|XPHB}为 0 的生物。{@actSaveFail} 目标死亡。一分钟之后，该目标转化为主宰泥怪家臣，除非在这之前它被复活或泥怪被摧毁。只有{@spell 祈愿术|XPHB}法术可以逆转此转化。"
+					]
+				}
+			],
+			"legendary": [
+				{
+					"ENG_name": "Arcane Spray",
+					"name": "奥术喷洒",
+					"entries": [
+						"{@actSave con} {@dc 20}，以泥怪为源的10尺{@variantrule 光环 [效应区域]|XPHB|光环}内的每个生物。{@actSaveFail} 16（{@damage 3d10}）力场伤害。{@actSaveSuccess} 仅半伤。{@actSaveSuccessOrFail} 在其下个回合开始前，泥怪无法再次使用此动作。"
+					]
+				},
+				{
+					"ENG_name": "Manipulate",
+					"name": "操纵",
+					"entries": [
+						"{@actSave cha} {@dc 20}，泥怪60尺内可见的一生物。{@actSaveFail} 26（{@damage 4d12}）心灵伤害，且若目标有能力，它采取{@variantrule 反应|XPHB}沿泥怪选择的水平方向移动至多其{@variantrule 速度|XPHB}的距离，并循最安全的路线。{@actSaveSuccess} 仅半伤。{@actSaveSuccessOrFail} 在其下个回合开始前，泥怪无法再次使用此动作。"
+					]
+				},
+				{
+					"ENG_name": "Strike",
+					"name": "打击",
+					"entries": [
+						"泥怪移动至多其{@variantrule 速度|XPHB}的距离，并进行一次猛击攻击。"
+					]
+				}
+			],
+			"environment": [
+				"urban"
+			],
+			"treasure": [
+				"任何"
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/tokens/Sovereign Ooze Monarch.webp"
+			},
+			"foundryTokenScale": 1.4,
+			"traitTags": [
+				"Amorphous",
+				"Magic Resistance",
+				"Spider Climb"
+			],
+			"senseTags": [
+				"B"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"C",
+				"CS",
+				"TP"
+			],
+			"damageTags": [
+				"B",
+				"O",
+				"Y"
+			],
+			"miscTags": [
+				"AOE",
+				"MA",
+				"RCH"
+			],
+			"conditionInflict": [
+				"blinded"
+			],
+			"savingThrowForced": [
+				"charisma",
+				"constitution",
+				"dexterity"
+			],
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"ENG_name": "Sovereign Ooze Vassal",
+			"name": "主宰泥怪家臣",
+			"source": "DnDBeyondDrops",
+			"page": "2026-08-13",
+			"size": [
+				"M"
+			],
+			"type": "ooze",
+			"alignment": [
+				"N"
+			],
+			"ac": [
+				14
+			],
+			"hp": {
+				"average": 60,
+				"formula": "8d8 + 24"
+			},
+			"speed": {
+				"walk": 30,
+				"climb": 30
+			},
+			"str": 18,
+			"dex": 10,
+			"con": 16,
+			"int": 5,
+			"wis": 12,
+			"cha": 6,
+			"senses": [
+				"盲视 120 尺"
+			],
+			"passive": 11,
+			"conditionImmune": [
+				"charmed",
+				"deafened",
+				"exhaustion",
+				"grappled",
+				"incapacitated",
+				"prone",
+				"restrained",
+				"stunned"
+			],
+			"languages": [
+				"心灵感应 60 尺"
+			],
+			"cr": "4",
+			"trait": [
+				{
+					"ENG_name": "Amorphous",
+					"name": "无定形",
+					"entries": [
+						"泥怪可以穿过窄至 1 寸的空间，且无需消耗额外移动距离。"
+					]
+				},
+				{
+					"ENG_name": "Merge",
+					"name": "融合",
+					"entries": [
+						"泥怪与距其 5 尺内的另一主宰泥怪家臣在一段{@variantrule 短休|XPHB}期间内融合。当两只泥怪都完成该{@variantrule 短休|XPHB}时，它们融合为一只主宰泥怪领主。"
+					]
+				},
+				{
+					"ENG_name": "Spider Climb",
+					"name": "蛛行",
+					"entries": [
+						"泥怪可以攀爬困难表面（包括沿天花板），且无需进行属性检定。"
+					]
+				}
+			],
+			"action": [
+				{
+					"ENG_name": "Multiattack",
+					"name": "多重攻击",
+					"entries": [
+						"泥怪进行两次猛击攻击。"
+					]
+				},
+				{
+					"ENG_name": "Slam",
+					"name": "猛击",
+					"entries": [
+						"{@atkr m} {@hit 6}，触及5尺。{@h}13（{@damage 2d8 + 4}）钝击伤害。"
+					]
+				},
+				{
+					"ENG_name": "Arcane Glob {@recharge 5}",
+					"name": "奥术球{@recharge 5}",
+					"entries": [
+						"{@actSave dex} {@dc 13}，泥怪90尺内可见一点为中心、半径30尺{@variantrule 球状 [效应区域]|XPHB|球状}内的每个生物。{@actSaveFail} 18（{@damage 4d8}）力场伤害，且目标陷入{@condition 目盲|XPHB}状态，持续至其下个回合结束。{@actSaveSuccess} 仅半伤。"
+					]
+				}
+			],
+			"reaction": [
+				{
+					"ENG_name": "Damage Dispersal",
+					"name": "伤害散布",
+					"entries": [
+						"{@actTrigger} 泥怪受到一个法术或魔法效应的伤害。{@actResponse} 主宰泥怪将所受伤害减半（向下取整），且以其为源的 5 尺{@variantrule 光环 [效应区域]|XPHB|光环}内的每个生物受到10（{@damage 3d6}）力场伤害。"
+					]
+				}
+			],
+			"environment": [
+				"urban"
+			],
+			"treasure": [
+				"任何"
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/tokens/Sovereign Ooze Vassal.webp"
+			},
+			"foundryTokenScale": 1.4,
+			"traitTags": [
+				"Amorphous",
+				"Spider Climb"
+			],
+			"senseTags": [
+				"B"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"TP"
+			],
+			"damageTags": [
+				"B",
+				"O"
+			],
+			"miscTags": [
+				"AOE",
+				"MA"
+			],
+			"conditionInflict": [
+				"blinded"
+			],
+			"savingThrowForced": [
+				"dexterity"
+			],
+			"hasFluff": true,
+			"hasFluffImages": true
+		}
+	],
+	"monsterFluff": [
+		{
+			"ENG_name": "Angel of Death",
+			"name": "死亡天使",
+			"source": "DnDBeyondDrops",
+			"entries": [
+				{
+					"type": "entries",
+					"entries": [
+						"死亡天使又称卡佩里（carperi），被派遣去收取那些对神明而言极其珍贵或为其渴望的灵魂\u2014\u2014这些神明不想让灵魂有遗失或被截走的风险。",
+						"当神明之力认为某个凡人生物因好运、不当的神明干预或复活魔法而不公地逃脱了应得的死亡时，常会派遣死亡天使。在有人以不可思议的机率幸存的事故或其他不幸事件的余波中，常能见到这些天使的身影。",
+						"死亡天使颇有耐心，可能一连数日甚至数周监视一个命定将死的生物，等待致命一击降临。命定者或许能用眼角余光瞥见魔法伪装的天使潜伏躲藏，但当他们试图寻找时，天使便消失无踪。若死亡天使未能收割既定目标的灵魂，它会一直追猎该目标，直至目标死亡或死亡天使被击败。",
+						"死亡天使是一只六尺高的双足生物，颅骨为头，躯体干瘪如僵尸。细长的肢体从破旧的束腰外衣和残破肮脏的马裤中伸出，两只爪状的手握着一柄过大的镰刀。骷髅头上戴着一副面具，上面是它所追猎物种的笑脸，笑得令人发毛。死亡天使常常伪装成一个衣着朴素的农民类人生物，手里拿着一件寻常的农具。"
+					]
+				},
+				{
+					"type": "section",
+					"entries": [
+						{
+							"ENG_name": "Celestial Horrors",
+							"type": "entries",
+							"name": "天界恐怖",
+							"entries": [
+								"许多平民向天使祈祷，仰起泪痕斑驳的脸庞望向天空，寻求一位能解决他们的难题、抚平他们的冤屈或施予怜悯的强大存在。然而，应答这些祈祷的神明们没有透露的是：他们派来的天使往往比人人畏惧的恶魔与魔鬼更加可怖。这些恐怖之物出自天界血统，有的天生形态便骇人，有的则是与欲求无度的凡人打交道后，从原本良善的自我扭曲而成。"
+							]
+						}
+					]
+				}
+			],
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "external",
+						"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/Angel of Death.webp"
+					}
+				}
+			]
+		},
+		{
+			"ENG_name": "Angel of Obsession",
+			"name": "执念天使",
+			"source": "DnDBeyondDrops",
+			"entries": [
+				{
+					"type": "entries",
+					"entries": [
+						"若某位虔诚信徒祈求神明之力帮助对抗迫近的危险，且被认为值得保护，便可能被指派一位守护天使。这位天界生物会照看被指派的凡人，摧毁任何威胁。",
+						"若守护天使因受虐、任务中的灾难性失败或其他扭曲影响而堕落，它便会失去是非感，也失去轻重分寸。这样的守护天使会变成执念天使，又称库勒克西（khulexi）。",
+						"执念天使对守护对象产生强烈的占有欲，将守护对象身边的一切人与物都视为威胁，包括朋友与家人。一旦守护对象伤害或妨碍了天使，这位堕落的天界生物便会反噬其守护对象，任何试图协助守护对象的人也将面对天使的怒火。",
+						"执念天使的真实形态是一只三头双足、生有四翼的生物。其中一颗头是类人的，另外两颗头则凶残而近乎野兽；禽类、牛类、犬类、猫科与狼科最为典型。行走于凡人之间时，执念天使最常化身披甲战士或警觉动物的模样。"
+					]
+				},
+				{
+					"type": "section",
+					"entries": [
+						{
+							"ENG_name": "Celestial Horrors",
+							"type": "entries",
+							"name": "天界恐怖",
+							"entries": [
+								"许多平民向天使祈祷，仰起泪痕斑驳的脸庞望向天空，寻求一位能解决他们的难题、抚平他们的冤屈或施予怜悯的强大存在。然而，应答这些祈祷的神明们没有透露的是：他们派来的天使往往比人人畏惧的恶魔与魔鬼更加可怖。这些恐怖之物出自天界血统，有的天生形态便骇人，有的则是与欲求无度的凡人打交道后，从原本良善的自我扭曲而成。"
+							]
+						}
+					]
+				}
+			],
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "external",
+						"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/Angel of Obsession.webp"
+					}
+				}
+			]
+		},
+		{
+			"ENG_name": "Angel of Slaughter",
+			"name": "屠戮天使",
+			"source": "DnDBeyondDrops",
+			"entries": [
+				{
+					"type": "entries",
+					"entries": [
+						"屠戮天使又称米尔梅里克（myrmeriks），侍奉死亡之神（如被遗忘的国度设定中的米尔寇，或灰鹰设定中的奈落）。同一时间只存在三位屠戮天使。神明实体必须与屠戮天使交易才能换取其效力。",
+						"这些天使一次便在史诗般的屠杀中屠戮数百人。圣典将此类事件记录为对整座城市或整个国家触怒神明的警示。在少数情况下，某些个人可能招致神明的切齿痛恨，致使该神祇请求屠戮天使出手消灭其猎物。屠戮天使常驱使其他生物协助屠杀，有时还以天气事件或瘟疫为其暴行作掩护。",
+						"每位屠戮天使都居于堕影冥界中的一座堡垒里。作为效力的回报，屠戮天使会获赠它在灾难性伟业中收割的部分灵魂与尸体。天使要么吞噬这些灵魂以驱动其能力，要么役使这些灵魂来维护它位于堕影冥界的领地。",
+						"屠戮天使的真实形态是一股由鲜血、白骨、尸体与刀刃构成的旋风。它常幻化为巨人、巨兽或其他幽灵般的存在，去勘察它即将血洗的区域。许多凡人将屠戮天使的现身视为大灾将至的凶兆。"
+					]
+				},
+				{
+					"type": "section",
+					"entries": [
+						{
+							"ENG_name": "Celestial Horrors",
+							"type": "entries",
+							"name": "天界恐怖",
+							"entries": [
+								"许多平民向天使祈祷，仰起泪痕斑驳的脸庞望向天空，寻求一位能解决他们的难题、抚平他们的冤屈或施予怜悯的强大存在。然而，应答这些祈祷的神明们没有透露的是：他们派来的天使往往比人人畏惧的恶魔与魔鬼更加可怖。这些恐怖之物出自天界血统，有的天生形态便骇人，有的则是与欲求无度的凡人打交道后，从原本良善的自我扭曲而成。"
+							]
+						}
+					]
+				},
+				{
+					"type": "section",
+					"entries": [
+						{
+							"ENG_name": "Angel of Slaughter Lairs",
+							"type": "entries",
+							"name": "屠戮天使巢穴",
+							"entries": [
+								"每位屠戮天使在堕影冥界中都有一处独一无二的巢穴。除了堕影冥界固有的阴郁与绝望之外，这些巢穴中还散落着尸体，被天使所毁灭之人的亡灵萦绕不去。"
+							]
+						}
+					]
+				}
+			],
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "external",
+						"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/Angel of Slaughter.webp"
+					}
+				}
+			]
+		},
+		{
+			"ENG_name": "Angel of Vengeance",
+			"name": "复仇天使",
+			"source": "DnDBeyondDrops",
+			"entries": [
+				{
+					"type": "entries",
+					"entries": [
+						"复仇天使又称乌穆尔提（umulti），最初是星天神使，由更伟大的神明之力派去为蒙冤者寻求公义与报应。若星天神使在伸张正义时做出邪恶、不道德或不堪的行径，它便可能堕落。这些恶行使它在肉体与精神上日渐凋零，蜕变为复仇天使。",
+						"复仇天使将矛头指向冒犯神明实体的存在，且往往不论冒犯的轻重。这些天使志在杀戮而非谈判，复仇天使开口，只为让受害者知道他们即将死去。",
+						"复仇天使的真实形态是五道同心环中央的一只巨大火眼。圆环通常由契合其原本效命之神明之力的材质构成；例如，火焰神祇创造的天使会显现火焰之环，而财富神祇创造的天使则常佩贵重金属之环。复仇天使常伪装成沉默而目标明确的类人生物，身披甲胄、手执长剑。"
+					]
+				},
+				{
+					"type": "section",
+					"entries": [
+						{
+							"ENG_name": "Celestial Horrors",
+							"type": "entries",
+							"name": "天界恐怖",
+							"entries": [
+								"许多平民向天使祈祷，仰起泪痕斑驳的脸庞望向天空，寻求一位能解决他们的难题、抚平他们的冤屈或施予怜悯的强大存在。然而，应答这些祈祷的神明们没有透露的是：他们派来的天使往往比人人畏惧的恶魔与魔鬼更加可怖。这些恐怖之物出自天界血统，有的天生形态便骇人，有的则是与欲求无度的凡人打交道后，从原本良善的自我扭曲而成。"
+							]
+						}
+					]
+				}
+			],
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "external",
+						"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/Angel of Vengeance.webp"
+					}
+				}
+			]
+		},
+		{
+			"ENG_name": "Bondbeast",
+			"name": "羁绊兽",
+			"source": "DnDBeyondDrops",
+			"entries": [
+				{
+					"type": "entries",
+					"entries": [
+						"{@i 守护施法者的魔法仆从}",
+						"羁绊兽起初是一只普通动物，经施法者以严苛的魔法仪式转化而成。无论原本体型如何，它都会获得更高的智力，长到大型犬般的体型，并能通过可怖的啃咬施放魔法毒素。尽管仍能认出它昔日的动物模样，但每只羁绊兽的皮肤或皮毛上都带有独特的奥术符文。",
+						"在转化为羁绊兽的过程中，生物会保留原本的性情，因此大多数未来的联结施法者都会选择已经表现出忠诚与护主性的动物。转移羁绊兽的忠诚需要同样复杂的魔法仪式，且并不总是成功。",
+						"在\"羁绊兽起源\"表上掷骰或选择一个结果，以决定它的原形。",
+						{
+							"type": "table",
+							"caption": "羁绊兽起源",
+							"colLabels": [
+								"1d6",
+								"羁绊兽由......转化而来"
+							],
+							"colStyles": [
+								"col-2 text-center",
+								"col-10"
+							],
+							"rows": [
+								[
+									"1",
+									"一只黑白相间的雪貂。"
+								],
+								[
+									"2",
+									"一只毛发蓬乱的流浪猫。"
+								],
+								[
+									"3",
+									"一只身上有眼形斑点的鬣狗。"
+								],
+								[
+									"4",
+									"一只独眼的浣熊。"
+								],
+								[
+									"5",
+									"一只尾巴只剩残桩的臭鼬。"
+								],
+								[
+									"6",
+									"一只雪白毛色的雌狐。"
+								]
+							]
+						}
+					]
+				},
+				{
+					"type": "section",
+					"entries": [
+						{
+							"ENG_name": "Magical Bodyguards",
+							"type": "entries",
+							"name": "魔法护卫",
+							"entries": [
+								"法师利用其他生物（包括魔法构装体）来护佑与协助自身的历史由来已久。魔宠是最常见的魔法助手，构装盾卫则是最常见的魔法护卫之一。不过，更稀有的生物也可以充当魔法保护者或同伴。",
+								"创造、控制或与更不寻常生物缔结联结的方法往往是严守的秘密，只会传给受信任的盟友。施法者或许能作为魔法组织或阵营的成员学到此类秘密，但通常只有最有权势、最具影响力或最富有的成员才会被托付这些知识。",
+								"与这些独特的魔法护卫缔结联结并不像与魔法物品同调或召唤魔宠那么简单。创造它们可能耗时数月，与这些魔法护卫建立羁绊也需要数日。这一联结过程需要耗费魔法与体力，可能令创造者虚弱多日。"
+							]
+						}
+					]
+				}
+			],
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "external",
+						"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/Bondbeast.webp"
+					},
+					"credit": "Alejandro Pacheco"
+				}
+			]
+		},
+		{
+			"ENG_name": "Ice Elemental",
+			"name": "寒冰元素",
+			"source": "DnDBeyondDrops",
+			"entries": [
+				{
+					"type": "entries",
+					"entries": [
+						"寒冰元素原生于次生元素位面中的寒冰位面，即气元素位面与水元素位面相撞之处。构成寒冰元素的冰从淡蓝到霜白再到灰色深浅不一，也有些是透明的。锋利的冰锥从它们棱角分明的躯体上突出。寒冰元素可以将这些冰锥射向敌人，或用其刺穿仇敌。",
+						"寒冰元素有时会闯入寒风掠过更冷水域的凡间世界。这类条件最常出现在世界的极地，或世界与元素位面连结格外强韧之处。",
+						{
+							"type": "table",
+							"colLabels": [
+								"1d6",
+								"寒冰元素的身体特征是......"
+							],
+							"colStyles": [
+								"col-2 text-center",
+								"col-10"
+							],
+							"rows": [
+								[
+									"1",
+									"体内的液态水囊。"
+								],
+								[
+									"2",
+									"喷薄而出的雾气斑块。"
+								],
+								[
+									"3",
+									"色泽流转的冰体。"
+								],
+								[
+									"4",
+									"遍布躯体的半融雪泥。"
+								],
+								[
+									"5",
+									"打着旋的雪花纹样。"
+								],
+								[
+									"6",
+									"冻在体内的小鱼。"
+								]
+							]
+						}
+					]
+				},
+				{
+					"type": "section",
+					"entries": [
+						{
+							"ENG_name": "Para-elementals",
+							"type": "entries",
+							"name": "次生元素",
+							"entries": [
+								"在代表着构成多元宇宙诸元素的气、土、火、水四大元素位面之间，坐落着次生元素位面：元素位面相互碰撞、诸元素彼此交融的区域。这些次生元素位面是灰烬位面、寒冰位面、熔岩位面与软泥位面。这些位面是次生元素的家园：寒冰元素、熔岩元素、泥浆元素与烟雾元素。"
+							]
+						}
+					]
+				}
+			],
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "external",
+						"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/Ice Elemental.webp"
+					}
+				}
+			]
+		},
+		{
+			"ENG_name": "Mageguard Sphere",
+			"name": "法卫士球体",
+			"source": "DnDBeyondDrops",
+			"entries": [
+				{
+					"type": "entries",
+					"entries": [
+						"法卫士球体是一种小型漂浮装置，旨在吸收以守护对象为目标的恶意法术。这种球体多以木材、钢铁、黄铜或其他寻常材料制成。",
+						"法卫士球体最常出没于非冒险法师的居所附近\u2014\u2014这些法师畏惧同行法师的阴私法术，更甚于横行怪物的獠牙利爪。",
+						"法卫士球体具有初步的智能，使它们能发出声响、说话，并理解书面或口头命令。它们通常以单音节词回答简单问题，而对需要深思熟虑或微妙回应的复杂问题，则只会给出莫名其妙的答案。",
+						"虚荣或狡黠的创造者有时会把法卫士球体伪装成别的东西，或为愚弄潜在的敌人，或为增添一分神秘或格调。在\"法卫士球体外观\"表上掷骰或选择，以决定创造者可能如何伪装其法卫士球体。",
+						{
+							"type": "table",
+							"caption": "法卫士球体的伪装",
+							"colLabels": [
+								"1d10",
+								"法卫士球体被伪装成......"
+							],
+							"colStyles": [
+								"col-2 text-center",
+								"col-10"
+							],
+							"rows": [
+								[
+									"1",
+									"某种运动用球。"
+								],
+								[
+									"2",
+									"蝙蝠、蚊蝠或其他飞行生物。"
+								],
+								[
+									"3",
+									"一件童玩。"
+								],
+								[
+									"4",
+									"一团发光的光球。"
+								],
+								[
+									"5",
+									"一颗{@item 艾恩石|XDMG}。"
+								],
+								[
+									"6",
+									"一枚水果。"
+								],
+								[
+									"7",
+									"一只急速眨动的眼睛。"
+								],
+								[
+									"8",
+									"一颗半宝石。"
+								],
+								[
+									"9",
+									"一只眼柄波浪起伏的迷你眼魔。"
+								],
+								[
+									"10",
+									"一只噼啪冒着静电的鬼火。"
+								]
+							]
+						}
+					]
+				},
+				{
+					"type": "section",
+					"entries": [
+						{
+							"ENG_name": "Magical Bodyguards",
+							"type": "entries",
+							"name": "魔法护卫",
+							"entries": [
+								"法师利用其他生物（包括魔法构装体）来护佑与协助自身的历史由来已久。魔宠是最常见的魔法助手，构装盾卫则是最常见的魔法护卫之一。不过，更稀有的生物也可以充当魔法保护者或同伴。",
+								"创造、控制或与更不寻常生物缔结联结的方法往往是严守的秘密，只会传给受信任的盟友。施法者或许能作为魔法组织或阵营的成员学到此类秘密，但通常只有最有权势、最具影响力或最富有的成员才会被托付这些知识。",
+								"与这些独特的魔法护卫缔结联结并不像与魔法物品同调或召唤魔宠那么简单。创造它们可能耗时数月，与这些魔法护卫建立羁绊也需要数日。这一联结过程需要耗费魔法与体力，可能令创造者虚弱多日。"
+							]
+						}
+					]
+				}
+			],
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "external",
+						"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/Mageguard Sphere.webp"
+					},
+					"credit": "Alejandro Pacheco"
+				}
+			]
+		},
+		{
+			"ENG_name": "Magiplasm",
+			"name": "魔浆怪",
+			"source": "DnDBeyondDrops",
+			"entries": [
+				{
+					"type": "entries",
+					"entries": [
+						"{@i 守护施法者的魔法仆从}",
+						"最怪异也最强大的魔法护卫之一，是一种名为魔浆怪的不寻常软泥怪。这些半透明的生物虽然貌似简单无智的软泥怪，却远比它们聪明与驯从。",
+						"创造魔浆怪并与其联结的配方是严守的秘密。大多数施法者对创造并联结魔浆怪心存迟疑，因为有传言说，此过程会用一种诡异而无情的性情取代施法者的一部分人格。",
+						"一些与魔浆怪联结的施法者会像穿着宽大衣物一样将这生物套在身上。这奇异而吓人的景象往往足以令潜在的敌人知难而退。"
+					]
+				},
+				{
+					"type": "section",
+					"entries": [
+						{
+							"ENG_name": "Magical Bodyguards",
+							"type": "entries",
+							"name": "魔法护卫",
+							"entries": [
+								"法师利用其他生物（包括魔法构装体）来护佑与协助自身的历史由来已久。魔宠是最常见的魔法助手，构装盾卫则是最常见的魔法护卫之一。不过，更稀有的生物也可以充当魔法保护者或同伴。",
+								"创造、控制或与更不寻常生物缔结联结的方法往往是严守的秘密，只会传给受信任的盟友。施法者或许能作为魔法组织或阵营的成员学到此类秘密，但通常只有最有权势、最具影响力或最富有的成员才会被托付这些知识。",
+								"与这些独特的魔法护卫缔结联结并不像与魔法物品同调或召唤魔宠那么简单。创造它们可能耗时数月，与这些魔法护卫建立羁绊也需要数日。这一联结过程需要耗费魔法与体力，可能令创造者虚弱多日。"
+							]
+						}
+					]
+				}
+			],
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "external",
+						"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/Magiplasm.webp"
+					},
+					"credit": "Alejandro Pacheco"
+				}
+			]
+		},
+		{
+			"ENG_name": "Magma Elemental",
+			"name": "熔岩元素",
+			"source": "DnDBeyondDrops",
+			"entries": [
+				{
+					"type": "entries",
+					"entries": [
+						"熔岩元素原生于次生元素位面中的熔岩位面，即土元素位面与火元素位面相撞之处。维系熔岩元素的内里炼狱不断喷涌出更多物质。这使它们能以自身的碎块为武器，或向单个目标掷出翻滚的熔岩团，或抛出大团爆炸的熔岩以伤害成群的敌人。",
+						"在凡人世界，熔岩元素出没于火山活动剧烈的地区。从被熔岩流摧毁的居民区逃出的目击者，时常报告说在熔岩前锋见到熔融生物，早在熔岩到来之前便将一切砸碎烧毁。",
+						{
+							"type": "table",
+							"colLabels": [
+								"1d6",
+								"熔岩元素的身体中含有......"
+							],
+							"colStyles": [
+								"col-2 text-center",
+								"col-10"
+							],
+							"rows": [
+								[
+									"1",
+									"粗糙的玄武岩碎块。"
+								],
+								[
+									"2",
+									"闪闪发光的石英微粒。"
+								],
+								[
+									"3",
+									"来历不明的漂浮甲壳。"
+								],
+								[
+									"4",
+									"光泽的黑曜石块。"
+								],
+								[
+									"5",
+									"灰白色的浮石团。"
+								],
+								[
+									"6",
+									"细小的钻石碎粒。"
+								]
+							]
+						}
+					]
+				},
+				{
+					"type": "section",
+					"entries": [
+						{
+							"ENG_name": "Para-elementals",
+							"type": "entries",
+							"name": "次生元素",
+							"entries": [
+								"在代表着构成多元宇宙诸元素的气、土、火、水四大元素位面之间，坐落着次生元素位面：元素位面相互碰撞、诸元素彼此交融的区域。这些次生元素位面是灰烬位面、寒冰位面、熔岩位面与软泥位面。这些位面是次生元素的家园：寒冰元素、熔岩元素、泥浆元素与烟雾元素。"
+							]
+						}
+					]
+				}
+			],
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "external",
+						"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/Magma Elemental.webp"
+					}
+				}
+			]
+		},
+		{
+			"ENG_name": "Mud Elemental",
+			"name": "泥浆元素",
+			"source": "DnDBeyondDrops",
+			"entries": [
+				{
+					"type": "entries",
+					"entries": [
+						"泥浆元素有时也被称为软泥元素，原生于次生元素位面中的软泥位面，即土元素位面与水元素位面相撞之处。它们的天然形态是一团滴落的泥污，但能将自身塑造成各种形态，伸出看似手臂、腿或触手的凸起。",
+						"在凡人世界遇到的泥浆元素可能出现在泥土与水相接触的任何地方：海岸线、河岸或雨林。它们最常现身于泥沼、沼泽与湿地，在那里它们能以最简单的形态存在。试图排干泥沼或采挖泥炭的凡人可能会触怒这些生物。",
+						{
+							"type": "table",
+							"colLabels": [
+								"1d6",
+								"泥浆元素的身体中含有......"
+							],
+							"colStyles": [
+								"col-2 text-center",
+								"col-10"
+							],
+							"rows": [
+								[
+									"1",
+									"腐烂植物的碎屑。"
+								],
+								[
+									"2",
+									"片片绿藻。"
+								],
+								[
+									"3",
+									"被吞没生物的残骸。"
+								],
+								[
+									"4",
+									"磨得扁平光滑的岩石。"
+								],
+								[
+									"5",
+									"不同颜色土壤的条纹。"
+								],
+								[
+									"6",
+									"小小的蝾螈、水螈与蜥蜴。"
+								]
+							]
+						}
+					]
+				},
+				{
+					"type": "section",
+					"entries": [
+						{
+							"ENG_name": "Para-elementals",
+							"type": "entries",
+							"name": "次生元素",
+							"entries": [
+								"在代表着构成多元宇宙诸元素的气、土、火、水四大元素位面之间，坐落着次生元素位面：元素位面相互碰撞、诸元素彼此交融的区域。这些次生元素位面是灰烬位面、寒冰位面、熔岩位面与软泥位面。这些位面是次生元素的家园：寒冰元素、熔岩元素、泥浆元素与烟雾元素。"
+							]
+						}
+					]
+				}
+			],
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "external",
+						"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/Mud Elemental.webp"
+					}
+				}
+			]
+		},
+		{
+			"ENG_name": "Smoke Elemental",
+			"name": "烟雾元素",
+			"source": "DnDBeyondDrops",
+			"entries": [
+				{
+					"type": "entries",
+					"entries": [
+						"烟雾元素原生于次生元素位面中的灰烬位面，即气元素位面与火元素位面相撞之处。构成烟雾元素的灰烬从细微尘粒到炽热气流不等。其成分混合物被吸入后会引起呼吸问题，攻击时则会灼伤眼睛。讽刺的是，强风会稀释烟雾元素的灰烬本质，反而能对它造成伤害。",
+						"烟雾元素很少前往其他位面，除非被魔法召唤或经传送门穿行。不过，在凡人世界的某人开启通往火元素位面的传送门以焚物、驱动锻炉或运转奥术机械之处，它们可能出现。与大火搏斗的人们常常发现，自己不得不应付被卷入他们世界的、既困惑又充满敌意的烟雾元素。",
+						{
+							"type": "table",
+							"colLabels": [
+								"1d6",
+								"烟雾元素的身体特征是......"
+							],
+							"colStyles": [
+								"col-2 text-center",
+								"col-10"
+							],
+							"rows": [
+								[
+									"1",
+									"鲜肉的香气。"
+								],
+								[
+									"2",
+									"燃烧灰烬的炽热尘粒。"
+								],
+								[
+									"3",
+									"萤火虫。"
+								],
+								[
+									"4",
+									"各种颜色的光焰。"
+								],
+								[
+									"5",
+									"打着旋的黑白烟团。"
+								],
+								[
+									"6",
+									"它所杀者的缕缕亡灵。"
+								]
+							]
+						}
+					]
+				},
+				{
+					"type": "section",
+					"entries": [
+						{
+							"ENG_name": "Para-elementals",
+							"type": "entries",
+							"name": "次生元素",
+							"entries": [
+								"在代表着构成多元宇宙诸元素的气、土、火、水四大元素位面之间，坐落着次生元素位面：元素位面相互碰撞、诸元素彼此交融的区域。这些次生元素位面是灰烬位面、寒冰位面、熔岩位面与软泥位面。这些位面是次生元素的家园：寒冰元素、熔岩元素、泥浆元素与烟雾元素。"
+							]
+						}
+					]
+				}
+			],
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "external",
+						"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/Smoke Elemental.webp"
+					}
+				}
+			]
+		},
+		{
+			"ENG_name": "Sovereign Ooze Lord",
+			"name": "主宰泥怪领主",
+			"source": "DnDBeyondDrops",
+			"entries": [
+				{
+					"type": "entries",
+					"entries": [
+						"当主宰泥怪家臣彼此接近时，它们会不由自主地结合在一起。两只主宰泥怪家臣的融合过程耗时一小时，最终形成一只主宰泥怪领主。",
+						"融合而成的主宰泥怪领主比组成它的生物拥有更进化的智能。它们能思考、能谋划，还能在更复杂的层面上与其他生物心灵沟通。它们能与人交易\u2014\u2014更重要的是\u2014\u2014只要有利于自身目标，也能毁约。",
+						"除了自保的本能外，主宰泥怪领主还渴望找到与己相似的存在，命令其泥怪家臣四处搜寻。归根结底，它在寻找其他泥怪领主以融合成一只主宰泥怪君王。",
+						"然而在其核心深处，驱使主宰泥怪领主的，是将混沌与无序带给周遭一切的冲动。",
+						{
+							"ENG_name": "Sovereign Oozes",
+							"type": "entries",
+							"name": "主宰泥怪",
+							"entries": [
+								"粗心的法师、奇械师、炼金术士以及其他魔法造物的制造者，有时会随意处置失败的实验品。他们以为城市下水道或工坊地下室的排水格栅是倾倒魔法废料的安全场所。这些通常呈液态、满载魔法潜能的残余物，与有机物\u2014\u2014血液、排泄物或死肉\u2014\u2014发生作用，从而获得知觉与形体。这些新生的生物便是主宰泥怪。",
+								"研究过这些生物传说的贤者认为，或许还有另一个因素促成了主宰泥怪的诞生，以及它将世界转化为构成自身之物质的驱动力。这些专家提出了几种可能的催化剂：某股强大恶魔力量的干预，如朱庇莱克斯；某个混沌位面的影响，如混沌海或喧癫空隧；又或是某位与混沌或熵相关的神祇（或许还带有一丝邪恶）的操纵，如罗尔刹（Ralishaz）或萨瑞兹顿。",
+								"与许多其他软泥怪不同，主宰泥怪拥有高度的知觉，而进化程度更高的主宰泥怪甚至拥有智能。这种认知能力使主宰泥怪的领主与君王形态能够交流，并制定涉及操纵其他生物的精密计划。",
+								"主宰泥怪能化作它们遇到过（或吃掉过）的其他生物的粗略外形。这些形态无法复现精细细节，但已足够精致，有时能骗过不留心的旁观者或视线被黑暗遮蔽之人。",
+								"主宰泥怪吞噬有机物以获取能量，并通过与其他主宰泥怪结合来增长力量。两只主宰泥怪家臣可以结合成一只主宰泥怪领主，两只主宰泥怪领主可以结合成一只主宰泥怪君王。专家们不确定两只或更多君王能否结合，而他们也希望永远不必知道答案。"
+							]
+						}
+					]
+				}
+			],
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "external",
+						"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/Sovereign Ooze Lord.webp"
+					}
+				}
+			]
+		},
+		{
+			"ENG_name": "Sovereign Ooze Monarch",
+			"name": "主宰泥怪君王",
+			"source": "DnDBeyondDrops",
+			"entries": [
+				{
+					"type": "entries",
+					"entries": [
+						"当两只主宰泥怪领主融合时，产生的生物便是主宰泥怪君王。",
+						"主宰泥怪君王拥有更强的思考、沟通、推理与密谋能力。它们还会开始接收来自与其存在相关联的更伟大力量（若有）的讯息。若如此，它们便专注于实现那些更伟大力量的意愿。下方的\"更伟大力量\"表列出了可能控制主宰泥怪君王的存在。",
+						"在没有更伟大力量影响的情况下，主宰泥怪君王只想吞噬有机物，并将其他生物转化为主宰泥怪来侍奉自己。",
+						"泥怪君王彼此之间势同水火。若一只主宰泥怪君王进入另一只 50 英里范围内，它们会立即试图消灭对方\u2014\u2014或者说服其他生物代为出手。",
+						{
+							"type": "table",
+							"colLabels": [
+								"1d6",
+								"主宰泥怪君王听命于......"
+							],
+							"colStyles": [
+								"col-2 text-center",
+								"col-10"
+							],
+							"rows": [
+								[
+									"1",
+									"一位混沌与熵之神"
+								],
+								[
+									"2",
+									"一位意图兴风作浪的恶魔领主"
+								],
+								[
+									"3",
+									"只有它自己"
+								],
+								[
+									"4",
+									"当地一位盼着声东击西的巫妖"
+								],
+								[
+									"5",
+									"一位高等魔鬼"
+								],
+								[
+									"6",
+									"一位正在组建泥怪大军的奥术师"
+								]
+							]
+						},
+						{
+							"ENG_name": "Sovereign Oozes",
+							"type": "entries",
+							"name": "主宰泥怪",
+							"entries": [
+								"粗心的法师、奇械师、炼金术士以及其他魔法造物的制造者，有时会随意处置失败的实验品。他们以为城市下水道或工坊地下室的排水格栅是倾倒魔法废料的安全场所。这些通常呈液态、满载魔法潜能的残余物，与有机物\u2014\u2014血液、排泄物或死肉\u2014\u2014发生作用，从而获得知觉与形体。这些新生的生物便是主宰泥怪。",
+								"研究过这些生物传说的贤者认为，或许还有另一个因素促成了主宰泥怪的诞生，以及它将世界转化为构成自身之物质的驱动力。这些专家提出了几种可能的催化剂：某股强大恶魔力量的干预，如朱庇莱克斯；某个混沌位面的影响，如混沌海或喧癫空隧；又或是某位与混沌或熵相关的神祇（或许还带有一丝邪恶）的操纵，如罗尔刹或萨瑞兹顿。",
+								"与许多其他软泥怪不同，主宰泥怪拥有高度的知觉，而进化程度更高的主宰泥怪甚至拥有智能。这种认知能力使主宰泥怪的领主与君王形态能够交流，并制定涉及操纵其他生物的精密计划。",
+								"主宰泥怪能化作它们遇到过（或吃掉过）的其他生物的粗略外形。这些形态无法复现精细细节，但已足够精致，有时能骗过不留心的旁观者或视线被黑暗遮蔽之人。",
+								"主宰泥怪吞噬有机物以获取能量，并通过与其他主宰泥怪结合来增长力量。两只主宰泥怪家臣可以结合成一只主宰泥怪领主，两只主宰泥怪领主可以结合成一只主宰泥怪君王。专家们不确定两只或更多君王能否结合，而他们也希望永远不必知道答案。"
+							]
+						}
+					]
+				}
+			],
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "external",
+						"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/Sovereign Ooze Monarch.webp"
+					}
+				}
+			]
+		},
+		{
+			"ENG_name": "Sovereign Ooze Vassal",
+			"name": "主宰泥怪家臣",
+			"source": "DnDBeyondDrops",
+			"entries": [
+				{
+					"type": "entries",
+					"entries": [
+						"当被丢弃的魔法实验废料（尤其是炼金制剂与药水）与智慧生物的有机物混合时，便会产生主宰泥怪家臣。一缕魔法火花为混合物注入生命。这些软泥怪最常诞生于炼金店铺附近的下水道、奥术学校地下的大型洞窟、法师塔的地下深处，或施法者聚集工作之地。",
+						"主宰泥怪家臣无法说话，但拥有一种心灵感应，能在初步层面上与其他生物交流。不过，它们能向其他主宰泥怪传达复杂的思想。",
+						"在没有外界刺激的情况下，主宰泥怪家臣受本能驱使吞噬有机物以求生存：血肉、植物、腐脏等等。然而，一旦接触到同类，它们便会产生与其融合的强烈冲动。它们也乐于服从主宰泥怪领主或君王的命令。",
+						{
+							"type": "table",
+							"colLabels": [
+								"1d6",
+								"泥怪家臣由......形成"
+							],
+							"colStyles": [
+								"col-2 text-center",
+								"col-10"
+							],
+							"rows": [
+								[
+									"1",
+									"与血液发生作用的废弃疗伤药膏"
+								],
+								[
+									"2",
+									"渗入一具尸体的仪式蜡烛融蜡"
+								],
+								[
+									"3",
+									"浸入鼠粪的惰性炽火胶"
+								],
+								[
+									"4",
+									"浸入食腐虫残骸的变质治疗药水"
+								],
+								[
+									"5",
+									"与下水道污水混合的腐化圣水"
+								],
+								[
+									"6",
+									"浸透一团毛发的失败成长药水"
+								]
+							]
+						},
+						{
+							"ENG_name": "Sovereign Oozes",
+							"type": "entries",
+							"name": "主宰泥怪",
+							"entries": [
+								"粗心的法师、奇械师、炼金术士以及其他魔法造物的制造者，有时会随意处置失败的实验品。他们以为城市下水道或工坊地下室的排水格栅是倾倒魔法废料的安全场所。这些通常呈液态、满载魔法潜能的残余物，与有机物\u2014\u2014血液、排泄物或死肉\u2014\u2014发生作用，从而获得知觉与形体。这些新生的生物便是主宰泥怪。",
+								"研究过这些生物传说的贤者认为，或许还有另一个因素促成了主宰泥怪的诞生，以及它将世界转化为构成自身之物质的驱动力。这些专家提出了几种可能的催化剂：某股强大恶魔力量的干预，如朱庇莱克斯；某个混沌位面的影响，如混沌海或喧癫空隧；又或是某位与混沌或熵相关的神祇（或许还带有一丝邪恶）的操纵，如罗尔刹或萨瑞兹顿。",
+								"与许多其他软泥怪不同，主宰泥怪拥有高度的知觉，而进化程度更高的主宰泥怪甚至拥有智能。这种认知能力使主宰泥怪的领主与君王形态能够交流，并制定涉及操纵其他生物的精密计划。",
+								"主宰泥怪能化作它们遇到过（或吃掉过）的其他生物的粗略外形。这些形态无法复现精细细节，但已足够精致，有时能骗过不留心的旁观者或视线被黑暗遮蔽之人。",
+								"主宰泥怪吞噬有机物以获取能量，并通过与其他主宰泥怪结合来增长力量。两只主宰泥怪家臣可以结合成一只主宰泥怪领主，两只主宰泥怪领主可以结合成一只主宰泥怪君王。专家们不确定两只或更多君王能否结合，而他们也希望永远不必知道答案。"
+							]
+						}
+					]
+				}
+			],
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "external",
+						"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/Sovereign Ooze Vassal.webp"
+					}
+				}
+			]
+		}
+	],
+	"legendaryGroup": [
+		{
+			"ENG_name": "Angel of Slaughter",
+			"name": "屠戮天使",
+			"source": "DnDBeyondDrops",
+			"page": "2026-06-04",
+			"regionalEffects": [
+				"包含屠戮天使巢穴的区域受其存在影响，产生以下效应：",
+				{
+					"type": "list",
+					"style": "list-hang-notitle",
+					"items": [
+						{
+							"ENG_name": "Looming Shadows",
+							"type": "item",
+							"name": "阴影迫临",
+							"entries": [
+								"在巢穴 1 英里内完成{@variantrule 短休|XPHB}的任何生物（天使及其盟友除外）必须通过一次{@dc 15}感知豁免，否则从该次短休中得不到任何益处。"
+							]
+						},
+						{
+							"ENG_name": "Screams of the Damned",
+							"type": "item",
+							"name": "受诅者哀嚎",
+							"entries": [
+								"被天使带回巢穴的受折磨灵魂无尽哀嚎，反复重历死亡创伤。在巢穴 1 英里内的生物无法获得或消耗{@variantrule 英雄激励|XPHB}。"
+							]
+						}
+					]
+				}
+			]
+		}
+	],
+	"book": [
+		{
+			"ENG_name": "D&D Beyond Drops\u2014Fourth Edition Map Bundle",
+			"name": "空际远坠\u2014\u2014第四版地图合集",
+			"id": "2026-05-07",
+			"source": "DnDBeyondDrops",
+			"group": "other",
+			"cover": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/covers/FourthEditionMapsBundle.webp"
+			},
+			"published": "2026-05-07",
+			"contents": [
+				{
+					"ENG_name": "Fourth Edition Map Bundle",
+					"name": "第四版地图合集",
+					"headers": [
+						"即用遭遇",
+						"地下城",
+						"室内",
+						"酒馆",
+						"城市",
+						"载具",
+						"荒野"
+					]
+				}
+			]
+		},
+		{
+			"ENG_name": "D&D Beyond Drops\u2014Horror Maps",
+			"name": "空际远坠\u2014\u2014恐怖地图",
+			"id": "2026-06-04",
+			"source": "DnDBeyondDrops",
+			"group": "other",
+			"cover": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/covers/DnDBeyondDrops.webp"
+			},
+			"published": "2026-06-04",
+			"contents": [
+				{
+					"ENG_name": "Horror Maps",
+					"name": "恐怖地图"
+				}
+			]
+		},
+		{
+			"ENG_name": "D&D Beyond Drops\u2014Elemental Maps",
+			"name": "空际远坠\u2014\u2014元素地图",
+			"id": "2026-07-02",
+			"source": "DnDBeyondDrops",
+			"group": "other",
+			"cover": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/covers/DnDBeyondDrops.webp"
+			},
+			"published": "2026-07-02",
+			"contents": [
+				{
+					"ENG_name": "Elemental Maps",
+					"name": "元素地图"
+				}
+			]
+		},
+		{
+			"ENG_name": "D&D Beyond Drops\u2014Sewer Maps",
+			"name": "空际远坠\u2014\u2014下水道地图",
+			"id": "2026-08-13",
+			"source": "DnDBeyondDrops",
+			"group": "other",
+			"cover": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/covers/DnDBeyondDrops.webp"
+			},
+			"published": "2026-08-13",
+			"contents": [
+				{
+					"ENG_name": "Sewer Maps",
+					"name": "下水道地图"
+				}
+			]
+		},
+		{
+			"ENG_name": "D&D Beyond Drops\u2014Arcane Maps",
+			"name": "空际远坠\u2014\u2014奥术地图",
+			"id": "2026-09-03",
+			"source": "DnDBeyondDrops",
+			"group": "other",
+			"cover": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/covers/DnDBeyondDrops.webp"
+			},
+			"published": "2026-09-03",
+			"contents": [
+				{
+					"ENG_name": "Arcane Maps",
+					"name": "奥术地图"
+				}
+			]
+		}
+	],
+	"bookData": [
+		{
+			"id": "2026-05-07",
+			"source": "DnDBeyondDrops",
+			"data": [
+				{
+					"ENG_name": "Fourth Edition Map Bundle",
+					"type": "section",
+					"name": "第四版地图合集",
+					"entries": [
+						{
+							"ENG_name": "Drop-In Encounters",
+							"type": "entries",
+							"name": "即用遭遇",
+							"entries": [
+								{
+									"type": "gallery",
+									"images": [
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/path-through-the-woods.webp"
+											},
+											"title": "强盗伏击！",
+											"width": 2758,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 146,
+												"offsetX": 62
+											},
+											"id": "002"
+										}
+									]
+								}
+							],
+							"id": "001"
+						},
+						{
+							"ENG_name": "Dungeons",
+							"type": "entries",
+							"name": "地下城",
+							"entries": [
+								{
+									"type": "gallery",
+									"images": [
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/cavern-collection-over-river.webp"
+											},
+											"title": "河上洞窟群，带兵营与瀑布入口。",
+											"width": 4096,
+											"height": 2887,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 134,
+												"offsetX": 40,
+												"offsetY": 36
+											},
+											"id": "004"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/cavern-and-throne.webp"
+											},
+											"title": "洞窟与王座，带溪流、枝形吊灯与蘑菇。",
+											"width": 4096,
+											"height": 2887,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 407,
+												"offsetX": 45,
+												"offsetY": 57,
+												"scale": 3
+											},
+											"id": "005"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/chamber-entrance-and-portal.webp"
+											},
+											"title": "石室入口与传送门，隧道台阶通向魔法法阵。",
+											"width": 1815,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 117,
+												"offsetX": -47,
+												"offsetY": 79
+											},
+											"id": "006"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/grotto-chamber.webp"
+											},
+											"title": "洞窟石室，带喷泉与立柱。",
+											"width": 4096,
+											"height": 2982,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 104,
+												"offsetX": -18,
+												"offsetY": -37,
+												"scale": 2
+											},
+											"id": "007"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/kobold-lair.webp"
+											},
+											"title": "狗头人巢穴，带王座、营地与灌木巨石掩体。",
+											"width": 4096,
+											"height": 3134,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 182,
+												"offsetX": 45,
+												"offsetY": -9
+											},
+											"id": "008"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/chamber-of-bones.webp"
+											},
+											"title": "白骨石室，带阳台、地面排水口、牢房与血迹。",
+											"width": 4096,
+											"height": 2953,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 190,
+												"offsetX": -48,
+												"offsetY": -51
+											},
+											"id": "009"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/tomb-chamber-a.webp"
+											},
+											"title": "陵寝石室A，带棺柩、雕像与骸骨。",
+											"width": 4096,
+											"height": 2953,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 190,
+												"offsetX": 55,
+												"offsetY": 53
+											},
+											"id": "00a"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/tomb-chamber-b.webp"
+											},
+											"title": "陵寝石室B，带棺柩、雕像与蛛网。",
+											"width": 2939,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 193,
+												"offsetX": 21,
+												"offsetY": 23
+											},
+											"id": "00b"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/tomb-chamber-c.webp"
+											},
+											"title": "陵寝石室C，带空棺与祭坛。",
+											"width": 4096,
+											"height": 3308,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 206,
+												"offsetX": -8,
+												"offsetY": -2
+											},
+											"id": "00c"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/cultist-temple-chamber.webp"
+											},
+											"title": "邪教徒神庙石室，带血祭仪式、传送门与魔法法阵。",
+											"width": 2877,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 135,
+												"offsetX": 22,
+												"offsetY": 23
+											},
+											"id": "00d"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/cultist-temple-chambers-l1.webp"
+											},
+											"title": "邪教徒神庙石室一层，带雕像、壁炉、祭坛与庭院。",
+											"width": 3766,
+											"height": 4086,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 109,
+												"offsetX": -16,
+												"offsetY": 53
+											},
+											"id": "00e"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/cultist-temple-chambers-l2.webp"
+											},
+											"title": "邪教徒神庙石室二层，带祭坛、牢房与密道出口。",
+											"width": 3793,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 195,
+												"offsetX": -38,
+												"offsetY": -47,
+												"scale": 2
+											},
+											"id": "00f"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/draconic-monastery.webp"
+											},
+											"title": "龙类修道院，带祭坛、龙像、武士像与多个房间。",
+											"width": 2877,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 271,
+												"offsetX": 36,
+												"offsetY": 36,
+												"scale": 2
+											},
+											"id": "010"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/draconic-temple-chamber.webp"
+											},
+											"title": "龙类神庙石室，带神龛、武士像、祭坛与洞穴入口。",
+											"width": 2939,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 193,
+												"offsetX": 19,
+												"offsetY": 20
+											},
+											"id": "011"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/draconic-temple-chambers.webp"
+											},
+											"title": "龙类神庙石室群，带雕像、瓦砾、地面镶嵌画与传送门入口。",
+											"width": 2877,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 136,
+												"offsetX": 18,
+												"offsetY": 11
+											},
+											"id": "012"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/drow-temple-chamber.webp"
+											},
+											"title": "卓尔神庙石室，带祭坛、圣水盆与魔法法阵。",
+											"width": 4096,
+											"height": 2888,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 135,
+												"offsetX": 25,
+												"offsetY": 29
+											},
+											"id": "013"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/temple-chamber-of-the-snake.webp"
+											},
+											"title": "蛇之神庙石室，带螺旋洞穴、卧室与储藏室。",
+											"width": 3581,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 101,
+												"offsetX": 25,
+												"offsetY": 26
+											},
+											"id": "014"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/temple-chambers.webp"
+											},
+											"title": "神庙石室群，带牢房与布满电光宝球的仪式厅。",
+											"width": 4096,
+											"height": 2887,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 134,
+												"offsetX": 36,
+												"offsetY": 37
+											},
+											"id": "015"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/temple-complex-and-graveyard.webp"
+											},
+											"title": "神庙建筑群与墓地，带圣所、喷泉厅与尸体。",
+											"width": 4113,
+											"height": 3106,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 82,
+												"offsetX": -27,
+												"offsetY": 24
+											},
+											"id": "016"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/temple-complex-with-portal.webp"
+											},
+											"title": "带传送门的神庙建筑群，另有多间环绕房间。",
+											"width": 2887,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 134,
+												"offsetX": 40,
+												"offsetY": 42
+											},
+											"id": "017"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/chamber-and-arcane-relic.webp"
+											},
+											"title": "石室与奥术圣物，带瓦砾与地面镶嵌画。",
+											"width": 4096,
+											"height": 2939,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 193,
+												"offsetX": 22,
+												"offsetY": 20
+											},
+											"id": "018"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/corridor-entrance.webp"
+											},
+											"title": "走廊入口，带骸骨与瓦砾。",
+											"width": 4096,
+											"height": 1772,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 112,
+												"offsetX": 24,
+												"offsetY": 41
+											},
+											"id": "019"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/draconic-chamber-throne-and-hall.webp"
+											},
+											"title": "龙类石室王座与大厅，带血迹斑斑的餐桌、立柱、地面龙纹镶嵌画与颅骨。",
+											"width": 4096,
+											"height": 2877,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 135,
+												"offsetX": 23,
+												"offsetY": 16
+											},
+											"id": "01a"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/labyrinth.webp"
+											},
+											"title": "迷宫，带洞穴入口、水室与沟壑。",
+											"width": 3793,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 152,
+												"offsetX": 89,
+												"offsetY": 18,
+												"scale": 2
+											},
+											"id": "01b"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/volcanic-chambers.webp"
+											},
+											"title": "火山石室群，带魔法传送门、瓦砾与圣所。",
+											"width": 4096,
+											"height": 2877,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 135,
+												"offsetX": 17,
+												"offsetY": 18
+											},
+											"id": "01c"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/volcanic-monastery.webp"
+											},
+											"title": "火山修道院，带魔法传送门、瓦砾与圣所。",
+											"width": 4096,
+											"height": 2877,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 136,
+												"offsetX": 11,
+												"offsetY": 9
+											},
+											"id": "01d"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/arcanists-laboratory-and-library.webp"
+											},
+											"title": "奥术师的实验室与图书馆，带仪式法阵、传送门与洞穴入口。",
+											"width": 4096,
+											"height": 2887,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 134,
+												"offsetX": 41,
+												"offsetY": 35
+											},
+											"id": "01e"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/chambers-and-bedroom.webp"
+											},
+											"title": "石室群与卧室，带水池与浴室。",
+											"width": 2939,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 193,
+												"offsetX": 19,
+												"offsetY": 21
+											},
+											"id": "01f"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/complex.webp"
+											},
+											"title": "建筑群，带魔法法阵、牢房与解谜室。",
+											"width": 3335,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 98,
+												"offsetX": 11,
+												"offsetY": -6
+											},
+											"id": "020"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/cult-chambers.webp"
+											},
+											"title": "邪教石室群，带神龛、兵营与镣铐。",
+											"width": 2939,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 193,
+												"offsetX": 22,
+												"offsetY": 21
+											},
+											"id": "021"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/cult-citadel.webp"
+											},
+											"title": "邪教城堡，带魔法法阵、祭坛、雕像、血迹与镣铐刑房。",
+											"width": 2877,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 135,
+												"offsetX": 18,
+												"offsetY": 21
+											},
+											"id": "022"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/dwarven-citadel.webp"
+											},
+											"title": "矮人城堡，带军械库、议事厅与王座厅。",
+											"width": 4096,
+											"height": 3136,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 173,
+												"offsetX": 11,
+												"offsetY": 4,
+												"scale": 4
+											},
+											"id": "023"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/giant-citadel-a-level-1.webp"
+											},
+											"title": "巨人城堡A一层，带卧室、牢房与大门。",
+											"width": 4096,
+											"height": 3137,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 167,
+												"offsetX": 100,
+												"offsetY": 63,
+												"scale": 4
+											},
+											"id": "024"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/giant-citadel-a-level-2.webp"
+											},
+											"title": "巨人城堡A二层，带矿坑、宝库与池塘。",
+											"width": 4096,
+											"height": 3136,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 167,
+												"offsetX": 4,
+												"offsetY": 67,
+												"scale": 4
+											},
+											"id": "025"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/giant-citadel-a-level-3.webp"
+											},
+											"title": "巨人城堡A三层，带王座、巢穴与垃圾堆。",
+											"width": 4096,
+											"height": 3136,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 167,
+												"offsetX": -3,
+												"offsetY": 73,
+												"scale": 4
+											},
+											"id": "026"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/giant-citadel-b.webp"
+											},
+											"title": "巨人城堡B，带洞穴、锻炉、刑房与兵营。",
+											"width": 4096,
+											"height": 3136,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 173,
+												"offsetX": 48,
+												"offsetY": -90,
+												"scale": 4
+											},
+											"id": "027"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/infernal-blacksmith-chambers.webp"
+											},
+											"title": "地狱铁匠石室群，带铁匠熔炉与圆形工作坑。",
+											"width": 4096,
+											"height": 2887,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 134,
+												"offsetX": 37,
+												"offsetY": 37
+											},
+											"id": "028"
+										}
+									]
+								}
+							],
+							"id": "003"
+						},
+						{
+							"ENG_name": "Interiors",
+							"type": "entries",
+							"name": "室内",
+							"entries": [
+								{
+									"type": "gallery",
+									"images": [
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/library-in-the-arctic.webp"
+											},
+											"title": "极地图书馆，带血淋淋的心脏、冰封水域与雕像。",
+											"width": 2887,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 134,
+												"offsetX": 40,
+												"offsetY": 41
+											},
+											"id": "02a"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/arcanists-hideout.webp"
+											},
+											"title": "奥术师的藏身处，火山之上设图书馆与实验室。",
+											"width": 4096,
+											"height": 3165,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 190,
+												"offsetX": -40,
+												"offsetY": 95,
+												"scale": 5
+											},
+											"id": "02b"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/abandoned-home-a.webp"
+											},
+											"title": "废弃民居A，带厨房、水井与壁炉。",
+											"width": 4096,
+											"height": 2953,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 191,
+												"offsetX": 49,
+												"offsetY": 46
+											},
+											"id": "02c"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/abandoned-home-b.webp"
+											},
+											"title": "废弃民居B，带书房、厨房与杂草丛生的庭院。",
+											"width": 3793,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 207,
+												"offsetX": 34,
+												"offsetY": 15
+											},
+											"id": "02d"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/arcanists-home.webp"
+											},
+											"title": "奥术师的居所，带魔法仪式法阵与地下迷宫。",
+											"width": 4096,
+											"height": 3118,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 165,
+												"offsetX": -41,
+												"offsetY": -53
+											},
+											"id": "02e"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/hunters-home.webp"
+											},
+											"title": "猎户居所，带卧室、四周树林与道路。",
+											"width": 2892,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 205,
+												"offsetX": 23,
+												"offsetY": -6
+											},
+											"id": "02f"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/manor-a.webp"
+											},
+											"title": "庄园A，带上下两层图书馆、仆役住处与塔楼。",
+											"width": 3335,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 107,
+												"offsetX": 18,
+												"offsetY": 16
+											},
+											"id": "030"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/manor-b.webp"
+											},
+											"title": "庄园B，带多层布局、餐厅、卧室与办公室。",
+											"width": 4096,
+											"height": 2887,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 134,
+												"offsetX": 39,
+												"offsetY": 35
+											},
+											"id": "031"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/swamp-home.webp"
+											},
+											"title": "沼泽居所，带小船、湿地与神秘光亮。",
+											"width": 2925,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 193,
+												"offsetX": 37,
+												"offsetY": 17
+											},
+											"id": "032"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/fort.webp"
+											},
+											"title": "堡垒，带大厅、兵营与雕像。",
+											"width": 4096,
+											"height": 3004,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 136,
+												"offsetX": 7,
+												"offsetY": 4
+											},
+											"id": "033"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/fort-that-is-heavily-damaged.webp"
+											},
+											"title": "重创堡垒，带兵营、军械库与卧室。",
+											"width": 2887,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 134,
+												"offsetX": 37,
+												"offsetY": 39
+											},
+											"id": "034"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/pirate-fort-1la.webp"
+											},
+											"title": "海盗堡垒一层a，带干船坞、仓库与拘留牢房。",
+											"width": 4096,
+											"height": 3165,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 161,
+												"offsetX": -56,
+												"offsetY": -24,
+												"scale": 2
+											},
+											"id": "035"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/pirate-fort-1lb.webp"
+											},
+											"title": "海盗堡垒一层b，带海岸瞭望塔与秘密入口。",
+											"width": 4391,
+											"height": 3169,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 123,
+												"offsetX": -16,
+												"offsetY": -23
+											},
+											"id": "036"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/pirate-fort-2l.webp"
+											},
+											"title": "海盗堡垒二层，带兵营、箭孔与绞盘。",
+											"width": 4096,
+											"height": 3165,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 161,
+												"offsetX": -57,
+												"offsetY": -25,
+												"scale": 2
+											},
+											"id": "037"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/tower.webp"
+											},
+											"title": "高塔，带尖刺外壁与单一石室。",
+											"width": 2785,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 131,
+												"offsetX": -54,
+												"offsetY": 2
+											},
+											"id": "038"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/counsel-chambers-and-offices.webp"
+											},
+											"title": "议事厅与办公处，带图书馆与灌木丛。",
+											"width": 3335,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 99,
+												"offsetX": 28,
+												"offsetY": 24
+											},
+											"id": "039"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/dwarven-monastery-complex.webp"
+											},
+											"title": "矮人修道院建筑群，带铁匠铺、兵营与圣所。",
+											"width": 4096,
+											"height": 3136,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 172,
+												"offsetX": -31,
+												"offsetY": 63,
+												"scale": 4
+											},
+											"id": "03a"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/dwarven-temple-complex-and-workshop.webp"
+											},
+											"title": "矮人神庙建筑群与工坊，带圣所、雕像与洞穴入口。",
+											"width": 4096,
+											"height": 3160,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 208,
+												"offsetX": 62,
+												"offsetY": 72,
+												"scale": 4
+											},
+											"id": "03b"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/monastery-complex-in-the-mountains-1l.webp"
+											},
+											"title": "山中修道院建筑群一层，带餐厅、马厩、庭院与训练室。",
+											"width": 4096,
+											"height": 3136,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 94,
+												"offsetX": 54,
+												"offsetY": 44,
+												"scale": 2
+											},
+											"id": "03c"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/monastery-complex-in-the-mountains-2l.webp"
+											},
+											"title": "山中修道院建筑群二层，带圣所、图书馆与塔楼。",
+											"width": 4096,
+											"height": 3137,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 94,
+												"offsetX": 59,
+												"offsetY": 44,
+												"scale": 2
+											},
+											"id": "03d"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/monastery-complex-ruin-on-a-flying-island-1l.webp"
+											},
+											"title": "浮空岛修道院废墟一层，带圣所与学堂。",
+											"width": 4096,
+											"height": 3159,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 142,
+												"offsetX": 9,
+												"offsetY": 6,
+												"scale": 3
+											},
+											"id": "03e"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/monastery-complex-ruin-on-a-flying-island-2l.webp"
+											},
+											"title": "浮空岛修道院废墟二层，带兵营与瓦砾。",
+											"width": 4096,
+											"height": 3159,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 216,
+												"offsetX": 85,
+												"offsetY": 120,
+												"scale": 3
+											},
+											"id": "03f"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/temple-chamber-in-the-city.webp"
+											},
+											"title": "城中神庙石室，四周为民居环绕。",
+											"width": 2910,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 193,
+												"offsetX": -3,
+												"offsetY": 27
+											},
+											"id": "040"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/temple-chamber-and-aquatic-shrine.webp"
+											},
+											"title": "神庙石室与水之神龛，带军械库、火盆与侧室。",
+											"width": 3793,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 157,
+												"offsetX": 39,
+												"offsetY": -14,
+												"scale": 2
+											},
+											"id": "041"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/docks-and-warehouse.webp"
+											},
+											"title": "码头与货栈，带围墙院落与蘑菇。",
+											"width": 4096,
+											"height": 3165,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 191,
+												"offsetX": -17,
+												"offsetY": 57,
+												"scale": 4
+											},
+											"id": "042"
+										}
+									]
+								}
+							],
+							"id": "029"
+						},
+						{
+							"ENG_name": "Taverns",
+							"type": "entries",
+							"name": "酒馆",
+							"entries": [
+								{
+									"type": "gallery",
+									"images": [
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/pirate-ship-tavern.webp"
+											},
+											"title": "海盗船酒馆，带朽坏的地板、家具与货物。",
+											"width": 2887,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 134,
+												"offsetX": 41,
+												"offsetY": 41
+											},
+											"id": "044"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/thieves-cave-market.webp"
+											},
+											"title": "盗贼洞窟集市，带多处入口与私密房间。",
+											"width": 1815,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 95,
+												"offsetX": 3,
+												"offsetY": 8
+											},
+											"id": "045"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/dockside-ship-inn.webp"
+											},
+											"title": "码头船坞旅店，带多层结构、寝室与吧台。",
+											"width": 3793,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 114,
+												"offsetX": 8,
+												"offsetY": 10
+											},
+											"id": "046"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/inn.webp"
+											},
+											"title": "旅店，带吧台、厨房与多层用餐区。",
+											"width": 4096,
+											"height": 2877,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 135,
+												"offsetX": 23,
+												"offsetY": 21
+											},
+											"id": "047"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/inn-in-rurual-village.webp"
+											},
+											"title": "乡间旅店，带厨房、卧室与戏台。",
+											"width": 3774,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 123,
+												"offsetX": -27,
+												"offsetY": -30
+											},
+											"id": "048"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/inn-with-mysterious-pit.webp"
+											},
+											"title": "带神秘深坑的旅店，带厨房、包间与向上的楼梯。",
+											"width": 4096,
+											"height": 2887,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 134,
+												"offsetX": 39,
+												"offsetY": 36
+											},
+											"id": "049"
+										}
+									]
+								}
+							],
+							"id": "043"
+						},
+						{
+							"ENG_name": "Urban",
+							"type": "entries",
+							"name": "城市",
+							"entries": [
+								{
+									"type": "gallery",
+									"images": [
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/classic-castle.webp"
+											},
+											"title": "经典城堡，带兵营、大厅与厨房。",
+											"width": 2745,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 140,
+												"offsetX": 53,
+												"offsetY": 77,
+												"scale": 4
+											},
+											"id": "04b"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/cliffside-castle.webp"
+											},
+											"title": "悬崖城堡，带兵营、墓地、大厅与瞭望塔。",
+											"width": 4096,
+											"height": 3136,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 200,
+												"offsetX": 112,
+												"offsetY": 63,
+												"scale": 4
+											},
+											"id": "04c"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/giants-lodge-citadel.webp"
+											},
+											"title": "巨人居所城堡，带兵营、墓地、大厅与瞭望塔。",
+											"width": 4096,
+											"height": 3136,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 162,
+												"offsetX": 23,
+												"offsetY": 15,
+												"scale": 4
+											},
+											"id": "04d"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/river-island-castle.webp"
+											},
+											"title": "河岛城堡，带城郭、农田与火炮。",
+											"width": 4096,
+											"height": 3159,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 83,
+												"offsetX": 20,
+												"offsetY": -46,
+												"distance": 20
+											},
+											"id": "04e"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/fishing-village.webp"
+											},
+											"title": "渔村，带空中步道与渔船。",
+											"width": 3579,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 270,
+												"offsetX": 138,
+												"offsetY": 100,
+												"scale": 4
+											},
+											"id": "04f"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/church-and-graveyard.webp"
+											},
+											"title": "教堂与墓地，带圣所、喷泉与破钟。",
+											"width": 2887,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 134,
+												"offsetX": 36,
+												"offsetY": 36
+											},
+											"id": "050"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/fisherman-huts.webp"
+											},
+											"title": "渔夫小屋，带海岸、篝火、道路与小船。",
+											"width": 3277,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 146,
+												"offsetX": 31
+											},
+											"id": "051"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/dam-over-river.webp"
+											},
+											"title": "河上水坝，带兵营、厨房与道路。",
+											"width": 3335,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 156,
+												"offsetX": -15,
+												"offsetY": -23,
+												"scale": 2
+											},
+											"id": "052"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/market-in-front-of-stage.webp"
+											},
+											"title": "戏台前的集市，带摊位与土路。",
+											"width": 4096,
+											"height": 2887,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 134,
+												"offsetX": 40,
+												"offsetY": 35
+											},
+											"id": "053"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/market-square-in-the-city.webp"
+											},
+											"title": "城中集市广场，带店铺、喷泉与下水道入口。",
+											"width": 2887,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 134,
+												"offsetX": 37,
+												"offsetY": 36
+											},
+											"id": "054"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/fort-in-the-badlands.webp"
+											},
+											"title": "荒地堡垒，带围墙、火炮与地下牢房。",
+											"width": 3538,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 127,
+												"offsetX": 32,
+												"offsetY": -23
+											},
+											"id": "055"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/cavern-entrance.webp"
+											},
+											"title": "洞窟入口，带旧管道与隐匿魔法。",
+											"width": 4096,
+											"height": 3160,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 183,
+												"offsetX": 11,
+												"offsetY": -22,
+												"scale": 4
+											},
+											"id": "056"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/alleys-and-house.webp"
+											},
+											"title": "小巷与房屋，带讲台、魔法传送门与瓦砾。",
+											"width": 4096,
+											"height": 2877,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 135,
+												"offsetX": 22,
+												"offsetY": 21
+											},
+											"id": "057"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/alleys-and-rooftops.webp"
+											},
+											"title": "小巷与屋顶，带道路、货车与水井。",
+											"width": 2887,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 134,
+												"offsetX": 39,
+												"offsetY": 40
+											},
+											"id": "058"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/city-that-is-flying.webp"
+											},
+											"title": "飞行之城，带广场、集市、酒馆与店铺。",
+											"width": 2953,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 191,
+												"offsetX": 45,
+												"offsetY": 46
+											},
+											"id": "059"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/gates-to-the-city.webp"
+											},
+											"title": "城市大门，带民居、田地与一方小池塘。",
+											"width": 2671,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 119,
+												"offsetX": 26,
+												"offsetY": 23
+											},
+											"id": "05a"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/roof-of-tower-in-the-sky.webp"
+											},
+											"title": "天空之塔的塔顶，附近漂浮着小岛。",
+											"width": 3577,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 107,
+												"offsetX": -36,
+												"offsetY": 19
+											},
+											"id": "05b"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/village-that-is-burning.webp"
+											},
+											"title": "燃烧的村庄，带广场、喷泉、树木与烈焰。",
+											"width": 3335,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 161,
+												"offsetX": -56,
+												"offsetY": -82,
+												"scale": 2
+											},
+											"id": "05c"
+										}
+									]
+								}
+							],
+							"id": "04a"
+						},
+						{
+							"ENG_name": "Vessels",
+							"type": "entries",
+							"name": "载具",
+							"entries": [
+								{
+									"type": "gallery",
+									"images": [
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/airship.webp"
+											},
+											"title": "飞艇，带兵营、火炮与船长室。",
+											"width": 4096,
+											"height": 2823,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 104,
+												"offsetX": -45,
+												"offsetY": 9
+											},
+											"id": "05e"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/shipwreck-on-the-seabottom.webp"
+											},
+											"title": "海底沉船，带漂浮残骸与陨石。",
+											"width": 4096,
+											"height": 3136,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 67,
+												"offsetX": 6
+											},
+											"id": "05f"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/ship-at-sea-a.webp"
+											},
+											"title": "海上船只A，带宽阔甲板与救生艇。",
+											"width": 1932,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 136,
+												"offsetX": 17,
+												"offsetY": 12
+											},
+											"id": "060"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/ship-at-sea-b.webp"
+											},
+											"title": "海上船只B，带小型甲板、索具与船锚。",
+											"width": 1978,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 136,
+												"offsetX": 9,
+												"offsetY": 26
+											},
+											"id": "061"
+										}
+									]
+								}
+							],
+							"id": "05d"
+						},
+						{
+							"ENG_name": "Wilderness",
+							"type": "entries",
+							"name": "荒野",
+							"entries": [
+								{
+									"type": "gallery",
+									"images": [
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/lake.webp"
+											},
+											"title": "湖泊，带小码头。",
+											"width": 2882,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 202,
+												"offsetX": 24,
+												"offsetY": 26
+											},
+											"id": "063"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/grotto-chamber-and-fey-grove.webp"
+											},
+											"title": "洞窟石室与精类树林，带池塘、岩石与坡地。",
+											"width": 2887,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 134,
+												"offsetX": 36,
+												"offsetY": 36
+											},
+											"id": "064"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/grotto-prison.webp"
+											},
+											"title": "洞窟监狱，带军械库与餐桌。",
+											"width": 1815,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 110,
+												"offsetX": -30,
+												"offsetY": 12
+											},
+											"id": "065"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/tunnel-chamber.webp"
+											},
+											"title": "隧道石室，带隐秘王座、珊瑚与潮池。",
+											"width": 3335,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 96,
+												"offsetX": -10,
+												"offsetY": -13
+											},
+											"id": "066"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/tunnel-chamber-creek.webp"
+											},
+											"title": "隧道石室溪流，带漩涡入口。",
+											"width": 4096,
+											"height": 2887,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 134,
+												"offsetX": 40,
+												"offsetY": 36
+											},
+											"id": "067"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/badlands-crossroads.webp"
+											},
+											"title": "荒地十字路口，带废墟。",
+											"width": 2877,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 135,
+												"offsetX": 4,
+												"offsetY": 5
+											},
+											"id": "068"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/path.webp"
+											},
+											"title": "小径，带瓦砾与仙人掌。",
+											"width": 4096,
+											"height": 2993,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 131,
+												"offsetX": -49,
+												"offsetY": -14
+											},
+											"id": "069"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/floating-island-in-an-elemental-storm.webp"
+											},
+											"title": "元素风暴中的浮空岛，带传送法阵与石柱。",
+											"width": 2887,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 134,
+												"offsetX": 39,
+												"offsetY": 45
+											},
+											"id": "06a"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/bridge-over-dried-creek.webp"
+											},
+											"title": "干涸溪流上的桥，带瓦砾与灌木。",
+											"width": 4096,
+											"height": 3308,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 206,
+												"offsetX": -12,
+												"offsetY": 19
+											},
+											"id": "06b"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/clearing.webp"
+											},
+											"title": "林间空地，带倒木与岩石露头。",
+											"width": 2846,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 204,
+												"offsetX": -11,
+												"offsetY": 16
+											},
+											"id": "06c"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/expanse-of-labyrinthian-woods.webp"
+											},
+											"title": "迷宫密林旷野，带蛛网、阶梯井与骸骨。",
+											"width": 4096,
+											"height": 3165,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 73,
+												"offsetX": -29,
+												"offsetY": 14
+											},
+											"id": "06d"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/site-of-the-monument.webp"
+											},
+											"title": "纪念碑所在地，带树篱、伐倒的树木与灌木。",
+											"width": 4096,
+											"height": 3100,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 90,
+												"offsetX": 8,
+												"offsetY": 12
+											},
+											"id": "06e"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/arctic-pass-and-cave-chamber.webp"
+											},
+											"title": "极地隘口与洞窟石室，带魔法法阵与通往深处的洞穴入口。",
+											"width": 4096,
+											"height": 2877,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 271,
+												"offsetX": 29,
+												"offsetY": 27,
+												"scale": 2
+											},
+											"id": "06f"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/site-of-a-crater.webp"
+											},
+											"title": "陨石坑所在地，带峭壁与四周树林。",
+											"width": 4096,
+											"height": 2877,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 271,
+												"offsetX": 26,
+												"offsetY": 31,
+												"scale": 2
+											},
+											"id": "070"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/crossroads.webp"
+											},
+											"title": "十字路口，带巨砾与稀疏灌木废墟。",
+											"width": 4096,
+											"height": 3135,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 182,
+												"offsetX": 46,
+												"offsetY": 45
+											},
+											"id": "071"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/path-and-campsite.webp"
+											},
+											"title": "小径与营地，带巨砾与稀疏灌木。",
+											"width": 4096,
+											"height": 2953,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 190,
+												"offsetX": 53,
+												"offsetY": 48
+											},
+											"id": "072"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/site-of-a-portal.webp"
+											},
+											"title": "传送门所在地，石柱间彩虹魔法流转。",
+											"width": 4096,
+											"height": 2915,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 194,
+												"offsetX": 13,
+												"offsetY": -1
+											},
+											"id": "073"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/site-of-the-walking-hut.webp"
+											},
+											"title": "行走的木屋所在地，带围墙、尸体与树木。",
+											"width": 3328,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 110,
+												"offsetX": -36,
+												"offsetY": 9
+											},
+											"id": "074"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/temple-in-the-sky.webp"
+											},
+											"title": "天空神庙，带雕像与中央楼阁。",
+											"width": 4096,
+											"height": 2887,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 134,
+												"offsetX": 42,
+												"offsetY": 33
+											},
+											"id": "075"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/temple-in-the-sky-damaged.webp"
+											},
+											"title": "受损的天空神庙，带奥术侵蚀。",
+											"width": 4096,
+											"height": 2887,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 134,
+												"offsetX": 41,
+												"offsetY": 30
+											},
+											"id": "076"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/battlefield-and-city-wreckage.webp"
+											},
+											"title": "战场与城市残骸，带尸体与瓦砾。",
+											"width": 2887,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 134,
+												"offsetX": 36,
+												"offsetY": 38
+											},
+											"id": "077"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/guard-tower-a.webp"
+											},
+											"title": "哨塔A，带魔法法阵与附近道路。",
+											"width": 2953,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 190,
+												"offsetX": 54,
+												"offsetY": 57
+											},
+											"id": "078"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/guard-tower-b.webp"
+											},
+											"title": "哨塔B，带魔法法阵与活板门。",
+											"width": 4096,
+											"height": 2953,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 191,
+												"offsetX": 48,
+												"offsetY": 49
+											},
+											"id": "079"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/homes.webp"
+											},
+											"title": "民居，带营地、骸骨与瓦砾。",
+											"width": 4096,
+											"height": 3308,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 203,
+												"offsetX": 15,
+												"offsetY": 39
+											},
+											"id": "07a"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/keep-and-walls-after-battle.webp"
+											},
+											"title": "战后要塞与城墙，带护城河、吊桥、瓦砾与营帐。",
+											"width": 2887,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 134,
+												"offsetX": 36,
+												"offsetY": 38
+											},
+											"id": "07b"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/outpost-ruins-outside-wall-a.webp"
+											},
+											"title": "墙外前哨废墟A，带两处岗哨、一座巨大雕像与水洼。",
+											"width": 2887,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 134,
+												"offsetX": 40,
+												"offsetY": 42
+											},
+											"id": "07c"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/outpost-ruins-outside-wall-b.webp"
+											},
+											"title": "墙外前哨废墟B，带两处岗哨、一座巨大雕像与积水。",
+											"width": 2887,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 134,
+												"offsetX": 40,
+												"offsetY": 42
+											},
+											"id": "07d"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/temple-entrance.webp"
+											},
+											"title": "神庙入口，带祭坛与向下的阶梯。",
+											"width": 4096,
+											"height": 2953,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 191,
+												"offsetX": 49,
+												"offsetY": 48
+											},
+											"id": "07e"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/chamber.webp"
+											},
+											"title": "石室，带蘑菇与水洼。",
+											"width": 4096,
+											"height": 2877,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 135,
+												"offsetX": 18,
+												"offsetY": 21
+											},
+											"id": "07f"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/river-hideout.webp"
+											},
+											"title": "河边藏身处，带阶梯入口、货物与雕像。",
+											"width": 2887,
+											"height": 4096,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 134,
+												"offsetX": 37,
+												"offsetY": 38
+											},
+											"id": "080"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/volcanic-complex.webp"
+											},
+											"title": "火山旷野A，带蜘蛛巢穴、熔岩桥与大门。",
+											"width": 4096,
+											"height": 3136,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 172,
+												"offsetX": 23,
+												"offsetY": -26,
+												"scale": 4
+											},
+											"id": "081"
+										},
+										{
+											"type": "image",
+											"href": {
+												"type": "external",
+												"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-05-07/volcanic-expanse.webp"
+											},
+											"title": "火山旷野B，带蒸汽喷口、大门与阶梯。",
+											"width": 4096,
+											"height": 3136,
+											"imageType": "map",
+											"grid": {
+												"type": "square",
+												"size": 172,
+												"offsetX": 14,
+												"offsetY": -6,
+												"scale": 4
+											},
+											"id": "082"
+										}
+									]
+								}
+							],
+							"id": "062"
+						}
+					],
+					"id": "000"
+				}
+			]
+		},
+		{
+			"id": "2026-06-04",
+			"source": "DnDBeyondDrops",
+			"data": [
+				{
+					"ENG_name": "Horror Maps",
+					"type": "section",
+					"name": "恐怖地图",
+					"entries": [
+						{
+							"type": "gallery",
+							"images": [
+								{
+									"type": "image",
+									"href": {
+										"type": "external",
+										"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-06-04/temple-complex-of-blood.webp"
+									},
+									"title": "鲜血神庙建筑群，带祭坛、瓦砾、深坑与魔法方尖碑。",
+									"width": 2877,
+									"height": 4096,
+									"imageType": "map",
+									"grid": {
+										"type": "square",
+										"size": 135
+									}
+								},
+								{
+									"type": "image",
+									"href": {
+										"type": "external",
+										"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-06-04/library-in-the-shadowfell.webp"
+									},
+									"title": "堕影冥界图书馆，带办公处与多层结构。",
+									"width": 4096,
+									"height": 2877,
+									"imageType": "map",
+									"grid": {
+										"type": "square",
+										"size": 135
+									}
+								},
+								{
+									"type": "image",
+									"href": {
+										"type": "external",
+										"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-06-04/temple-in-the-shadowfell.webp"
+									},
+									"title": "堕影冥界神庙，带祭坛、棺柩与瓦砾。",
+									"width": 2887,
+									"height": 4096,
+									"imageType": "map",
+									"grid": {
+										"type": "square",
+										"size": 135
+									}
+								},
+								{
+									"type": "image",
+									"href": {
+										"type": "external",
+										"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-06-04/graveyard-and-tomb.webp"
+									},
+									"title": "墓地与陵墓，带魔法法阵与树木。",
+									"width": 2877,
+									"height": 4096,
+									"imageType": "map",
+									"grid": {
+										"type": "square",
+										"size": 135
+									}
+								},
+								{
+									"type": "image",
+									"href": {
+										"type": "external",
+										"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-06-04/ruins-of-draconic-bone.webp"
+									},
+									"title": "龙骨废墟，带符文平台与成堆骸骨。",
+									"width": 4096,
+									"height": 2877,
+									"imageType": "map",
+									"grid": {
+										"type": "square",
+										"size": 136
+									}
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "2026-07-02",
+			"source": "DnDBeyondDrops",
+			"data": [
+				{
+					"ENG_name": "Elemental Maps",
+					"type": "section",
+					"name": "元素地图",
+					"entries": [
+						{
+							"type": "gallery",
+							"images": [
+								{
+									"type": "image",
+									"href": {
+										"type": "external",
+										"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-07-02/floating-island-on-the-plane-of-ash.webp"
+									},
+									"title": "灰烬位面浮空岛，带烟雾、火焰与瓦砾。",
+									"width": 4096,
+									"height": 2650,
+									"imageType": "map",
+									"grid": {
+										"type": "square",
+										"size": 162
+									}
+								},
+								{
+									"type": "image",
+									"href": {
+										"type": "external",
+										"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-07-02/cavern-on-the-plane-of-ice.webp"
+									},
+									"title": "寒冰位面洞窟，带积雪、水潭与雪崩。",
+									"width": 4096,
+									"height": 2650,
+									"imageType": "map",
+									"grid": {
+										"type": "square",
+										"size": 162
+									}
+								},
+								{
+									"type": "image",
+									"href": {
+										"type": "external",
+										"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-07-02/mountainside-on-the-plane-of-magma.webp"
+									},
+									"title": "熔岩位面山坡，带熔岩流。",
+									"width": 4096,
+									"height": 2650,
+									"imageType": "map",
+									"grid": {
+										"type": "square",
+										"size": 162
+									}
+								},
+								{
+									"type": "image",
+									"href": {
+										"type": "external",
+										"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-07-02/swamp-on-the-plane-of-ooze.webp"
+									},
+									"title": "软泥位面沼泽，带残骸与魔法传送门。",
+									"width": 4096,
+									"height": 2650,
+									"imageType": "map",
+									"grid": {
+										"type": "square",
+										"size": 162
+									}
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "2026-08-13",
+			"source": "DnDBeyondDrops",
+			"data": [
+				{
+					"ENG_name": "Sewer Maps",
+					"type": "section",
+					"name": "下水道地图",
+					"entries": [
+						{
+							"type": "gallery",
+							"images": [
+								{
+									"type": "image",
+									"href": {
+										"type": "external",
+										"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-08-13/sewer-dungeon-1.webp"
+									},
+									"title": "下水道地下城入口，带溪流与发光蘑菇。",
+									"width": 4096,
+									"height": 2650,
+									"imageType": "map",
+									"grid": {
+										"type": "square",
+										"size": 124
+									}
+								},
+								{
+									"type": "image",
+									"href": {
+										"type": "external",
+										"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-08-13/sewer-dungeon-2.webp"
+									},
+									"title": "下水道地下城内室，带蓄水池、水闸、桥梁与管道室。",
+									"width": 4096,
+									"height": 2650,
+									"imageType": "map",
+									"grid": {
+										"type": "square",
+										"size": 124
+									}
+								},
+								{
+									"type": "image",
+									"href": {
+										"type": "external",
+										"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-08-13/sewer-dungeon-3.webp"
+									},
+									"title": "下水道地下城头目石室与出口，带骸骨堆、陋屋与通向地面的梯子。",
+									"width": 4096,
+									"height": 2650,
+									"imageType": "map",
+									"grid": {
+										"type": "square",
+										"size": 124
+									}
+								},
+								{
+									"type": "image",
+									"href": {
+										"type": "external",
+										"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-08-13/sewer-dungeon-combined.webp"
+									},
+									"title": "下水道地下城全图，带溪流、蓄水池、水闸、桥梁、头目石室与通向地面的梯子。",
+									"width": 4096,
+									"height": 7884,
+									"imageType": "map",
+									"grid": {
+										"type": "square",
+										"size": 126
+									}
+								},
+								{
+									"type": "image",
+									"href": {
+										"type": "external",
+										"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-08-13/urban-city-map.webp"
+									},
+									"title": "城墙边街区，带民居、城门与菜贩推车。",
+									"width": 4096,
+									"height": 2887,
+									"imageType": "map",
+									"grid": {
+										"type": "square",
+										"size": 138
+									}
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "2026-09-03",
+			"source": "DnDBeyondDrops",
+			"data": [
+				{
+					"ENG_name": "Arcane Maps",
+					"type": "section",
+					"name": "奥术地图",
+					"entries": [
+						{
+							"type": "gallery",
+							"images": [
+								{
+									"type": "image",
+									"href": {
+										"type": "external",
+										"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-09-03/decrepit-wizards-tower.webp"
+									},
+									"title": "破败法师塔，带多层结构、魔法仪式法阵与残骸。",
+									"width": 4096,
+									"height": 2621,
+									"imageType": "map",
+									"grid": {
+										"type": "square",
+										"size": 164
+									}
+								},
+								{
+									"type": "image",
+									"href": {
+										"type": "external",
+										"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-09-03/arcane-laboratory.webp"
+									},
+									"title": "奥术实验室，带魔法仪式、奥术器材与多处测试点。",
+									"width": 4096,
+									"height": 2621,
+									"imageType": "map",
+									"grid": {
+										"type": "square",
+										"size": 164
+									}
+								},
+								{
+									"type": "image",
+									"href": {
+										"type": "external",
+										"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/maps/2026-09-03/failed-ritual-site.webp"
+									},
+									"title": "失败仪式现场，带坍毁的墙壁、残骸与魔法仪式法阵。",
+									"width": 4096,
+									"height": 2621,
+									"imageType": "map",
+									"grid": {
+										"type": "square",
+										"size": 164
+									}
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}
